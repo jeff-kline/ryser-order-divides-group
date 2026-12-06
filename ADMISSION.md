@@ -1,0 +1,11 @@
+# Release candidate, v0.1.0
+
+**Verdict: NOT YET ADMITTED.** The author approved the abstract and the README introduction on 6 December 2026. No version DOI has been assigned.
+
+| Gate | Candidate status |
+|---|---|
+| P1, prior work | The searches through 6 December 2026 found no earlier statement of Theorem 1, Corollary 1.1 or Theorem 2. They covered GitHub (repositories and code), Hexagon, aiXiv, arXiv, Gordon's repository and open surveys. The closest work is credited in the paper: OpenAI's comparison lemma and circulant Hadamard theorem, Giraudin's Menon analogue, Turyn, Leung–Ma–Schmidt, Leung–Schmidt and McFarland. We are aware of Lander's *Symmetric Designs*, Chapter 4, of Beth–Jungnickel–Lenz, Section VI.14, and of the *Handbook of Combinatorial Designs* chapter on difference sets, but were unable to access them. The author decided on 6 December 2026 to proceed without them. [Prior-art search](audit/p1/search-log.md) |
+| A1, claims and proof | Before drafting, a separate Claude reviewer proved Theorem 1 from the statement alone and then checked the original proof step by step. A second reviewer checked Theorem 2. Four fresh Claude agents then audited the assembled candidate in parallel, read-only. One checked the proofs; one checked the computations and their reproducibility, including an independent recomputation; one checked the citations and reran the prior-art search; one checked the claims, rendering and privacy. None found an error in Theorems 1 or 2 or Corollary 1.1. The root agent corrected one false side remark in §5, closed three small gaps, and added one missing hypothesis, $r\mid v$ in Lemma 4.1. All are recorded in the [audit summary](audit/reports/round1-summary-2026-12-06.md). These are same-platform AI checks, not peer review. [Audit](audit/README.md) |
+| R1, reproducibility and stewardship | The [verification record](VERIFICATION.md) gives the build, the hashes, the pinned data and the replay of all five checks (ALL MATCH). Still pending: the tag, the archive and the site entry. The intended archive route is the GitHub–Zenodo integration used for the predecessors. Each public action awaits the author's approval. |
+
+Independent expert review is pending. A Lean 4 formalization is in progress in a separate private repository. It is not part of this version and does not gate it.

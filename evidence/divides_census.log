@@ -1,0 +1,36 @@
+(a) brute force: n = m^2, lambda | m^2(m^2-1), v = 2m^2+lambda+m^2(m^2-1)/lambda, k = m^2+lambda
+    parameter triples (v,k,lambda) with n | v, 1<k<v-1, v <= 200000: 582
+    every triple has the shape lambda = mA, A | m^2-1, m | A^2-1, k = m(m+A), v = m((m+A)^2-1)/A
+    class       parity  triples  complement-reduced (A <= m-1)
+    Menon       even        222      111
+    Menon       odd         222      111
+    McFarland   even         54       27
+    McFarland   odd          56       28
+    interior    even         14        7
+    interior    odd          14        7
+    total triples 582, complement-reduced 291
+    distinct m: Menon 222, McFarland 55, interior 14
+    complement closure: True
+    direct enumeration, v <= 20000, k <= v/2, lambda = k(k-1)/(v-1): 100 triples
+    brute-force triples with v <= 20000, k <= v/2: 100; identical sets: True
+
+(b) Gordon cyclic keys DS(v,k,lambda,[v]) with n > 1 and n | v: 540
+    by status: {'All': 0, 'Yes': 0, 'No': 536, 'Open': 4} other: {}
+    keys with v <= 200000: 291, all in the census of (a): True (291)
+    largest v among the keys: 749956
+    class x status:
+      McFarland  No    85
+      McFarland  Open  3
+      Menon      No    431
+      Menon      Open  1
+      interior   No    20
+    Open keys:
+      (38115,1122,33) m=33 class=McFarland
+      (45325,1260,35) m=35 class=McFarland
+      (108900,54285,27060) m=165 class=Menon
+      (191691,3306,57) m=57 class=McFarland
+
+(c) interior examples in the census:
+    (320, 88, 24): m=8, A=3, class=interior, in census: True
+    (1350, 285, 60): m=15, A=4, class=interior, in census: True
+    interior triples with k <= v/2: 14; smallest five: [(320, 88, 24), (1350, 285, 60), (2205, 609, 168), (4032, 696, 120), (9800, 1435, 210)]

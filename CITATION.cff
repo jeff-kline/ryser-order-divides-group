@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the version DOI of the release you use."
+title: "Ryser's conjecture when the order divides the group order"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Kline
+    given-names: Jeffery
+license: GPL-3.0-only
+repository-code: "https://github.com/jeff-kline/ryser-order-divides-group"
+abstract: >-
+  Ryser conjectured that the order n = k - lambda of a nontrivial cyclic
+  (v,k,lambda) difference set is coprime to v. The paper proves that n does not
+  divide v. This contains the circulant Hadamard conjecture (v = 4n), proved by
+  OpenAI in 2026, and excludes cyclic difference sets with McFarland
+  parameters (m^2(m+2), m(m+1), m) for every m >= 2. The proof attaches a
+  sign to each prime dividing m, where n = m^2, and uses an alternating
+  product of character values to show that the signs agree. The same
+  comparison excludes 60 cyclic parameter sets listed as open in Gordon's La
+  Jolla Difference Set Repository.
+keywords:
+  - difference-sets
+  - ryser-conjecture
+  - cyclic-difference-sets
+  - circulant-hadamard
+  - mcfarland

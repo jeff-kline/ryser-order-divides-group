@@ -1,0 +1,54 @@
+Cyclic McFarland parameters (m^2(m+2), m(m+1), m), 2 <= m <= 3000
+| m | Total | Two primes | Several primes | Turyn tests | Sign only vs Turyn | Union | LS bound | Sign beyond both |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| prime power | 466 | 455 | 455 | 405 | 61 | 466 | 466 | 0 |
+| non-prime-power | 2533 | 729 | 1389 | 1919 | 614 | 2533 | 1217 | 264 |
+
+paper table: prime power total 466 Turyn excludes 405 Turyn misses 61 Turyn and LS miss 0
+paper table: not a prime power total 2533 Turyn excludes 1919 Turyn misses 614 Turyn and LS miss 264
+Theorem 2 (odd primes) excludes every odd m >= 3, and Turyn's tests exclude every even m (both asserted)
+
+Gordon cyclic McFarland keys: 89 (all m <= 90); status counts {'No': 86, 'Open': 3}
+Calibration: 14 non-prime-power rows where a two-prime sign pair exists and Gordon has a key
+| m | Gordon exclusion | Independent certificate |
+| --- | --- | --- |
+| 22 | Turyn | T8 |
+| 36 | Turyn | T8 |
+| 45 | Turyn | T6[95175,5] |
+| 50 | Turyn | T8 |
+| 51 | Turyn | T6[137853,17] |
+| 58 | Lander, Theorem 4.20 | T8 |
+| 69 | Turyn | T6[338031,23] |
+| 75 | BJL, Theorem VI.14.19 | T6[39375,25] |
+| 76 | BJL, Theorem VI.14.19 | T8 |
+| 77 | Turyn | T6[468391,7] |
+| 80 | Turyn | T8 |
+| 85 | Lander, Theorem 4.20 | T6[209525,17] |
+| 86 | Turyn | T8 |
+| 88 | BJL, Theorem VI.14.19 | T8 |
+all 14 are status No and reproduced by Turyn T6 or T8
+All Gordon No keys: 86; reproduced by T6/T8: 74; not reproduced: [7, 9, 15, 17, 21, 31, 41, 55, 63, 65, 79, 81]
+Gordon No keys not reproduced by T6/T8 (m, Gordon attribution, sign witness):
+  7	Schmidt	7,3
+  9	Schmidt	3,11
+  15	BJL, Theorem VI.14.19	3,17,5
+  17	Schmidt2	17,19
+  21	BJL, Theorem VI.14.19	3,23,7
+  31	Schmidt2	31,3
+  41	Schmidt2	41,43
+  55	Schmidt2	5,3,11
+  63	Schmidt2	3,5,7
+  65	BJL, Theorem VI.14.19	5,67,13
+  79	Schmidt	79,3
+  81	Schmidt	3,83
+every such m has a several-prime sign witness: True
+
+Open McFarland keys: 3 (m = [33, 35, 57])
+| m | v | k | lambda | S (first two are signed) | LS upper bound on m^2 |
+| --- | --- | --- | --- | --- | --- |
+| 33 | 38115 | 1122 | 33 | 3, 5, 11 | 251559/16 |
+| 35 | 45325 | 1260 | 35 | 5, 37, 7 | 226625/96 |
+| 57 | 191691 | 3306 | 57 | 3, 59, 19 | 63897/16 |
+
+Leung-Schmidt Example 2.7: F(165^2, 165) = {3: 1, 5: 2, 11: 2} (matches the published example)
+controls passed

@@ -1,0 +1,5 @@
+# script	arguments	pinned log	extra pinned file (byte comparison)	what it checks
+sign_table.py		sign_table.log		60 excluded Open rows (35 classical, 25 new, 34 with gcd(v,n)>1) and the 41-set control with 0 violations
+mcfarland.py		mcfarland.log	mcfarland-m3000.tsv	McFarland table m<=3000, 14 calibration rows, Open keys 33/35/57, Leung-Schmidt Example 2.7, per-m TSV
+divides_census.py		divides_census.log		census of parameters with n | v (v<=200000), direct cross-check (v<=20000), Gordon rows by status, interior examples
+exclusions_table.py		exclusions-table.tex		the appendix table of the 60 exclusions, typeset from evidence/sign_table.log
