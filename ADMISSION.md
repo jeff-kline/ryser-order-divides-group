@@ -1,10 +1,21 @@
 # Admission record
 
-Current verdict: ADMITTED
+Current verdict: ADMITTED for version 0.2.0. Version 0.3.0 is a release candidate and is not yet admitted.
 
-Version 0.2.0 was released, archived and admitted on 7 December 2026 under the project's [public research standard](https://jeff-kline.github.io/posts/research-program/index.html). It adds a Lean formalization of Theorem 1 and Corollary 1.1 in `lean/`; the theorems, lemmas and proofs of version 0.1.0 are unchanged. Admission records the release checks below. Independent expert peer review and external certification of correctness remain outstanding.
+## Version 0.3.0 candidate
+
+Version 0.3.0 adds Section 6 on groups with a cyclic quotient: Theorem 3, Lemma 6.2, Theorem 4 and Corollary 1.2, with a table of abelian groups in Gordon's repository. The abstract was rewritten and shortened. No theorem, lemma or proof of version 0.2.0 changed, and `lean/` is unchanged. The intended DOI route is the GitHub–Zenodo integration used for versions 0.1.0 and 0.2.0.
+
+| Gate | Candidate status |
+|---|---|
+| P1 · Prior work and credit | Pass. A rescan on 7 December 2026 found no earlier statement of Theorems 3 and 4 or Corollary 1.2. Giraudin's use of OpenAI's lemma for Menon parameters in other groups, and Turyn's character form of Lemma 6.2, are credited in the paper. The four inaccessible books listed for version 0.1.0 were again not consulted. [Prior-art search](audit/p1/search-log.md) |
+| A1 · Claims and proof | Pass. The author approved the new abstract, introduction and README text on 7 December 2026. Before drafting, a cold examiner on another platform verified the seventeen statements behind Section 6 (no error, four errata in supporting text). After drafting, a read-only audit of Section 6 found no mathematical error, and an independent check of Giraudin's Corollary 3, which Corollary 1.2 uses at the Menon endpoint, found no gap. Wording findings were applied. These are AI checks, not peer review; Giraudin's note is unrefereed. [Audit, round 2](audit/reports/round2-v030-2026-12-07.md) |
+| R1 · Reproducibility and archive | Candidate pass; archive pending. `make paper` is byte-reproducible and `make verify` prints ALL MATCH for all six checks. `code/group_table.py` reproduces the abelian counts, which agree key for key with an independent implementation. `lean/` is unchanged since its last CI run. [Verification](VERIFICATION.md) |
+
 
 ## Version 0.2.0
+
+Version 0.2.0 was released, archived and admitted on 7 December 2026 under the project's [public research standard](https://jeff-kline.github.io/posts/research-program/index.html). It adds a Lean formalization of Theorem 1 and Corollary 1.1 in `lean/`; the theorems, lemmas and proofs of version 0.1.0 are unchanged. Admission records the release checks below. Independent expert peer review and external certification of correctness remain outstanding.
 
 | Gate | Decision and evidence |
 |---|---|

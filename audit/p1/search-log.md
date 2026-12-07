@@ -86,5 +86,20 @@ Verdict: CLEAN. Version 0.2.0 makes no new priority claim, so this is a short re
   - Code searches found only items seen before.
 - **arXiv** (export API, newest first): Ryser AND difference; Lander AND difference; title "difference sets". Nothing after 29 October 2026 is relevant.
 
+## Rescan for version 0.3.0, 7 December 2026
+Verdict: CLEAN. The search looked for earlier statements of Theorems 3 and 4 and Corollary 1.2, and for new versions of the credited work. Before drafting, a separate prior-art lane had read the classical literature on difference sets in groups with a cyclic quotient. It found the image-in-a-quotient principle explicit for nonabelian groups (Turyn, Iiams, Wan, AbuGhneim–Smith, Dillon). It found Giraudin's use of OpenAI's lemma for Menon parameters, but no general form of the sign comparison.
+
+- **GitHub.** The positive control passed (`gh search repos butson`). A code search for `CirculantHadamard` in `openai` returned OpenAI's Lean files, so code search was working.
+  - Repository searches: ryser conjecture, difference set, circulant hadamard, mcfarland difference set, lander conjecture, menon difference set. Nothing relevant beyond the credited `teobanica/040` and this repository.
+  - Code searches for Lander, Ryser, McFarland and Giraudin terms returned nothing.
+- **Hexagon.** The positive control passed: "Hadamard difference" returns 2611.00102. Searches for "difference set", Lander, Ryser, McFarland, Menon and circulant, and the titles of the 2612 listing (2612.00001 to 2612.00652), found no statement of the new results. Giraudin's note is still at version 1.
+- **aiXiv API.** The control passed (Giraudin, 2611.00632). Searches for "difference set", Lander, Ryser, McFarland and Menon found only credited work.
+- **arXiv.** The export API was rate-limited after one query, and the HTML search was used for the rest. The control passed for 2610.37417. New since the last rescan:
+  - **2612.07668** (4 December 2026), "A new family of abelian difference sets disproving the multiplier conjecture". It constructs difference sets with parameters $(p^r(t+1)M,\,p^{r-1}tK,\,p^{r-1}(t-p^{r-1})K)$ in $\mathbb F_p^r	imes C_{(t+1)M}$. Its smallest member is $(765,192,48)$ in $C_3	imes C_{255}$, which Gordon's repository lists as open.
+    - In that family a prime divides $n$ but not $v$, so Theorem 4 and Corollary 1.2 do not apply.
+    - The coordinator applied Theorem 3 and Lemma 6.2 to 18 members of the family in their groups, and neither excludes any of them. $(765,192,48)$ in $C_3	imes C_{255}$ is not among the 417 exclusions.
+  - 2611.39328 (circulant Butson matrices of order $p^2$): not about difference sets.
+- **openai/math.** There is still only one circulant Hadamard preprint, and no sequel.
+
 ## Rescan before tagging
 If the tag is more than 7 days after 7 December 2026, rescan again and record it here.

@@ -1,0 +1,46 @@
+ds.json sha256 94324d16db357e77c1fda82d2ecccaf458373f1350ac163d8aa3b36a53feb062
+keys with square order n>1, by (status, group, excluded by Theorem 3):
+  ('All', 'cyclic', False) 27
+  ('All', 'noncyclic', False) 21
+  ('No', 'cyclic', False) 19713
+  ('No', 'cyclic', True) 2289
+  ('No', 'noncyclic', False) 50405
+  ('No', 'noncyclic', True) 4385
+  ('Open', 'cyclic', False) 5450
+  ('Open', 'cyclic', True) 63
+  ('Open', 'noncyclic', False) 52435
+  ('Open', 'noncyclic', True) 417
+  ('Yes', 'cyclic', False) 85
+  ('Yes', 'noncyclic', False) 983
+keys excluded by Lemma 6.2 (cyclic Sylow 2-subgroup), by (status, group):
+  ('No', 'cyclic') 3201
+  ('No', 'noncyclic') 2235
+CONTROL: existing difference sets (Yes or All) excluded: 0 []
+
+Theorem 3 excludes 417 noncyclic abelian keys listed Open, in 80 parameter sets
+  with n | v: 18 keys in 6 sets
+  kind: classical 269  new 148
+  sets with every excluded key new: 36
+  also excluded by LMS: 18  by T6 in a cyclic quotient: 50  by either: 53
+  excluded by neither: 364  of them new: 131
+  parameter sets with every Open noncyclic key excluded: 47
+
+n | v keys:
+  DS(83205,1892,43,[3,27735]) m 43 S (3, 43) signs (-1, 1) new LMS T6
+  DS(234423,3782,61,[3,78141]) m 61 S (3, 61) signs (-1, 1) new LMS T6
+  DS(433125,5700,75,[25,17325]) m 75 S (3, 7) signs (1, -1) new  
+  DS(433125,5700,75,[5,5,17325]) m 75 S (3, 7) signs (1, -1) new  
+  DS(433125,5700,75,[5,5,5,3465]) m 75 S (3, 7) signs (1, -1) new  
+  DS(505521,6320,79,[9,56169]) m 79 S (3, 79) signs (-1, 1) new LMS 
+  DS(505521,6320,79,[3,3,56169]) m 79 S (3, 79) signs (-1, 1) new LMS 
+  DS(505521,6320,79,[3,3,3,18723]) m 79 S (3, 79) signs (-1, 1) new LMS 
+  DS(608400,40755,2730,[4,152100]) m 195 S (3, 5, 13) signs (-1, -1, 1) new  
+  DS(608400,40755,2730,[2,2,152100]) m 195 S (3, 5, 13) signs (-1, -1, 1) new  
+  DS(696960,7832,88,[2,8,43560]) m 88 S (3, 11) signs (-1, 1) new  
+  DS(696960,7832,88,[2,24,14520]) m 88 S (3, 11) signs (-1, 1) new  
+  DS(696960,7832,88,[4,4,43560]) m 88 S (3, 11) signs (-1, 1) new  
+  DS(696960,7832,88,[4,12,14520]) m 88 S (3, 11) signs (-1, 1) new  
+  DS(696960,7832,88,[2,2,4,43560]) m 88 S (3, 11) signs (-1, 1) new  
+  DS(696960,7832,88,[2,2,12,14520]) m 88 S (3, 11) signs (-1, 1) new  
+  DS(696960,7832,88,[2,2,2,2,43560]) m 88 S (3, 11) signs (-1, 1) new  
+  DS(696960,7832,88,[2,2,2,6,14520]) m 88 S (3, 11) signs (-1, 1) new  

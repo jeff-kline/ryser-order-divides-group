@@ -2,9 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the version DOI of the release you use."
 title: "Ryser's conjecture when the order divides the group order"
 type: software
-version: 0.2.0
-doi: "10.5281/zenodo.24915578"
-date-released: 2026-12-07
+version: 0.3.0
 authors:
   - family-names: Kline
     given-names: Jeffery
@@ -19,7 +17,10 @@ abstract: >-
   sign to each prime dividing m, where n = m^2, and uses an alternating
   product of character values to show that the signs agree. The same
   comparison excludes 60 cyclic parameter sets listed as open in Gordon's La
-  Jolla Difference Set Repository.
+  Jolla Difference Set Repository. The comparison needs only a cyclic quotient
+  of the group; with Giraudin's theorem on Menon parameters it gives the
+  conclusion of Lander's conjecture for abelian groups with n | v whose Sylow
+  subgroups at the primes of n are cyclic.
 keywords:
   - difference-sets
   - ryser-conjecture

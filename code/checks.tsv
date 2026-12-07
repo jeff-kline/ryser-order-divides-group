@@ -3,3 +3,4 @@ sign_table.py		sign_table.log		60 excluded Open rows (35 classical, 25 new, 34 w
 mcfarland.py		mcfarland.log	mcfarland-m3000.tsv	McFarland table m<=3000, 14 calibration rows, Open keys 33/35/57, Leung-Schmidt Example 2.7, per-m TSV
 divides_census.py		divides_census.log		census of parameters with n | v (v<=200000), direct cross-check (v<=20000), Gordon rows by status, interior examples
 exclusions_table.py		exclusions-table.tex		the appendix table of the 60 exclusions, typeset from evidence/sign_table.log
+group_table.py		group_table.log	group-exclusions.tsv	Theorem 3 and Lemma 6.2 on every abelian key: 417 Open noncyclic keys in 80 sets (148 new, 18 with n|v, 53 also LMS or T6), 0 of 1116 existing keys excluded
