@@ -3,8 +3,9 @@
 **Paper.** Run `make paper` in the repository root; it needs GNU make and pdfLaTeX. The build runs two TeX passes with a fixed timestamp. It fails on any LaTeX warning, overfull box or unresolved reference. It is byte-reproducible: two consecutive builds gave the same PDF.
 - Source SHA-256 in the tagged release `v0.1.0`: `22dfc388a528e2a0931d703e3d0f8e1bc67e41cc6b5edd9c20f4203354ad473c`.
 - PDF SHA-256 in the tagged release `v0.1.0`: `04cff7dcb40e9ad79cae7dbbbcbe3b8dc22c732dc3d7746963a7094ffe315a34`.
-- After admission the default branch adds the version DOI to the title page and changes nothing else in the source. Default-branch source SHA-256: `42d67672d74f0886e307bfb735cb038c4b366c76aa631954c8dbb56f8bd977cd`. Default-branch PDF SHA-256: `8292a6a006147ad115bcb3d31e16ff0811e0b3224c54eb7ebc56d05f53ccf5e4`.
-- Version 0.2.0 candidate: source SHA-256 `d156ad126496dc38fdc319adf1d99f1b837e11a9b8fa35d836f5b5e7e4b8822e`, PDF SHA-256 `84a4b9219c91065f0a3c5b2dc2e01f21bacb6c3f09fdf5221e538c7df787650a`. Two consecutive builds gave the same PDF. It adds Section 9 on the Lean formalization; nothing else in the proofs changed.
+- After admission of version 0.1.0 the default branch added the version DOI to the title page and changed nothing else in the source. Default-branch source SHA-256 then: `42d67672d74f0886e307bfb735cb038c4b366c76aa631954c8dbb56f8bd977cd`. Default-branch PDF SHA-256: `8292a6a006147ad115bcb3d31e16ff0811e0b3224c54eb7ebc56d05f53ccf5e4`.
+- Version 0.2.0, tagged release `v0.2.0`: source SHA-256 `d156ad126496dc38fdc319adf1d99f1b837e11a9b8fa35d836f5b5e7e4b8822e`, PDF SHA-256 `84a4b9219c91065f0a3c5b2dc2e01f21bacb6c3f09fdf5221e538c7df787650a`. Two consecutive builds gave the same PDF. It adds Section 9 on the Lean formalization; nothing else in the proofs changed. The release asset is this PDF.
+- After admission of version 0.2.0 the default branch replaces the title-page DOI with the version 0.2.0 DOI and changes nothing else in the source. Default-branch source SHA-256: `dcb62fa4798496dbfafb26a3442850ec2847f3c2441e62ee5c409b004441d1c7`. Default-branch PDF SHA-256: `21a0050c160259d584bac5a573349c71efb2cbda8a54fd03580fc2fc9984f296`; two consecutive builds gave the same PDF.
 - The PDF has 7 pages, and every embedded font is Type 1.
 - The reference build used pdfTeX 1.40.22 (TeX Live 2021, MacPorts 2021.58693_2) and GNU Make 3.81.
 

@@ -1,20 +1,33 @@
 # Admission record
 
-Current verdict: ADMITTED for version 0.1.0. Version 0.2.0 is a release candidate and is not yet admitted.
+Current verdict: ADMITTED
 
-## Version 0.2.0 candidate
+Version 0.2.0 was released, archived and admitted on 7 December 2026 under the project's [public research standard](https://jeff-kline.github.io/posts/research-program/index.html). It adds a Lean formalization of Theorem 1 and Corollary 1.1 in `lean/`; the theorems, lemmas and proofs of version 0.1.0 are unchanged. Admission records the release checks below. Independent expert peer review and external certification of correctness remain outstanding.
 
-Version 0.2.0 adds a Lean formalization of Theorem 1 and Corollary 1.1 in `lean/`. No theorem, lemma or proof of version 0.1.0 changed. The intended DOI route is the GitHub–Zenodo integration used for version 0.1.0.
+## Version 0.2.0
 
-| Gate | Candidate status |
+| Gate | Decision and evidence |
 |---|---|
-| P1 · Prior work and credit | Pass. Version 0.2.0 makes no new priority claim; a rescan on 7 December 2026 found no new relevant work. [Prior-art search](audit/p1/search-log.md) OpenAI's Lean files are credited in the paper and in `lean/NOTICE`. |
+| P1 · Prior work and credit | Pass. Version 0.2.0 makes no new priority claim; a rescan on 7 December 2026 found no new relevant work. OpenAI's Lean files are credited in the paper and in `lean/NOTICE`. [Prior-art search](audit/p1/search-log.md) |
 | A1 · Claims and proof | Pass. The author approved the new sentences on 7 December 2026. The theorem statements of version 0.1.0 are unchanged. The coordinator compared every Lean statement with the paper before the proofs were written; the eight statements did not change afterwards. [Lean statement review](audit/lean-fidelity.md) |
-| R1 · Reproducibility and archive | Candidate pass; archive pending. This repository's Lean workflow built `lean/` at its last change, commit e7dfeda ([run 47744005688](https://github.com/jeff-kline/ryser-order-divides-group/actions/runs/47744005688)); the axiom report is in `evidence/lean.txt`. `make paper` is byte-reproducible and `make verify` prints ALL MATCH. [Verification](VERIFICATION.md) |
+| R1 · Reproducibility and archive | Pass. This repository's Lean workflow built `lean/` at its last change, commit e7dfeda ([run 47744005688](https://github.com/jeff-kline/ryser-order-divides-group/actions/runs/47744005688)); the axiom report is in `evidence/lean.txt`. `make paper` is byte-reproducible and `make verify` prints ALL MATCH. The Zenodo file is byte-identical to GitHub's archive of the tag. The deployed Public Work entry links the canonical repository and the version DOI. [Verification](VERIFICATION.md) · [Site entry](https://jeff-kline.github.io/#project-ryser-order-divides-group) |
+
+| Item | Verified value |
+|---|---|
+| Release | [v0.2.0](https://github.com/jeff-kline/ryser-order-divides-group/releases/tag/v0.2.0) at [c8286709f7cb49f573b2de267cb224891eca4a96](https://github.com/jeff-kline/ryser-order-divides-group/commit/c8286709f7cb49f573b2de267cb224891eca4a96) |
+| Version DOI | [10.5281/zenodo.24915578](https://doi.org/10.5281/zenodo.24915578) |
+| All-versions DOI | [10.5281/zenodo.24911933](https://doi.org/10.5281/zenodo.24911933) |
+| Zenodo file | `jeff-kline/ryser-order-divides-group-v0.2.0.zip`, 820512 bytes. [Public record](https://zenodo.org/records/24915578) |
+| SHA-256 | `16fc9bbbbadde3291c1c7f7720b23e3b2a5d355f368d6fd46945519645d29eee` |
+| Provider MD5 | `fbd848fdcda6ae5cbcf4c940fea680d0` |
+| GitHub tag archive | Two downloads of the API zipball for `v0.2.0` were byte-identical to the Zenodo file. Its 144 files match `git archive v0.2.0`. |
+| Public Work listing | [Site commit 3c02950](https://github.com/jeff-kline/jeff-kline.github.io/commit/3c02950853912ad80e74dd1764efab3b48b28587) · [Successful Pages deployment](https://github.com/jeff-kline/jeff-kline.github.io/actions/runs/47753169830) |
+
+Zenodo lists Jeffery Kline as the creator and GPL-3.0 as the licence, and classifies the repository snapshot as software, dated 7 December 2026. The tagged files retain their candidate wording. The default branch gives the active version DOI. The vendored OpenAI files under `lean/OAI/` keep their Apache-2.0 license within the GPL-3.0-only distribution. [Version history](CORRECTIONS.md)
 
 ## Version 0.1.0
 
-Version 0.1.0 was released, archived and admitted on 7 December 2026 under the project's [public research standard](https://jeff-kline.github.io/posts/research-program/index.html). Admission records the release checks below. Independent expert peer review and external certification of correctness remain outstanding.
+Version 0.1.0 was released, archived and admitted on 7 December 2026.
 
 | Gate | Decision and evidence |
 |---|---|
@@ -35,4 +48,4 @@ Version 0.1.0 was released, archived and admitted on 7 December 2026 under the p
 
 Zenodo lists Jeffery Kline as the creator and GPL-3.0 as the licence, and classifies the repository snapshot as software, dated 7 December 2026. The tagged files retain their candidate wording. The default branch gives the active version DOI. [Version history](CORRECTIONS.md)
 
-A Lean 4 formalization is in progress in a separate private repository. It is not part of this version and did not gate it.
+Version 0.1.0 had no formalization; the Lean work did not gate it.
