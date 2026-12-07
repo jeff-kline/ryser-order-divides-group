@@ -1,5 +1,6 @@
 Axiom report of `lake build Ryser` (lean/Ryser/Audit.lean and lean/Ryser/ProjectionAudit.lean).
-PRELIMINARY: copied from the development build of the identical sources; to be replaced by the output of this repository's own CI run on the candidate commit.
+Source: GitHub Actions run 47743151638 of this repository, commit 26923fa, 7 December 2026 (success; placeholder check: "No placeholders found").
+https://github.com/jeff-kline/ryser-order-divides-group/actions/runs/47743151638
 
 Ryser/ProjectionAudit.lean:7:0: 'Ryser.integralTwist_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
 Ryser/ProjectionAudit.lean:8:0: 'Ryser.centered_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -76,5 +76,15 @@ Verdict: CLEAN. The root agent ran this rescan itself while the repository was p
 - **arXiv** (export API, newest first): Ryser AND difference; Lander AND difference; McFarland AND difference; title "difference sets".
   - Nearest: Schmidt's Hadamard difference sets of order $4p^2$ (27 October 2026, Menon parameters), already listed.
 
+## Rescan for version 0.2.0, 7 December 2026, 03:34 UTC
+Verdict: CLEAN. Version 0.2.0 makes no new priority claim, so this is a short rescan for work that appeared after the previous one (01:24 UTC).
+
+- **Hexagon.** Searches for Ryser, Lander, McFarland, "difference set" and Turyn returned the same 16 identifiers as before. The RSS feed's 15 newest items include no difference-set paper.
+- **aiXiv.** Searches for Ryser, Lander, "difference set" and McFarland returned no identifier missing from the previous rescan.
+- **GitHub.** The positive control passed: `gh search repos butson` lists `acprk/butson-hadamard-prime-once`.
+  - Repositories updated since 2 December that match "ryser" or "difference set" are unrelated. Among them: a project on Ryser's hypergraph conjecture, `hapybeing/ryser-5-2-projection-barrier`; a Paley-construction implementation, `damarcu27/difference-set-hadamard-matrix`; and the signed-difference-set repositories already seen.
+  - Code searches found only items seen before.
+- **arXiv** (export API, newest first): Ryser AND difference; Lander AND difference; title "difference sets". Nothing after 29 October 2026 is relevant.
+
 ## Rescan before tagging
 If the tag is more than 7 days after 7 December 2026, rescan again and record it here.
