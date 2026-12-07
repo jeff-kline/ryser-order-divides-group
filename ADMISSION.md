@@ -1,6 +1,18 @@
 # Admission record
 
-Current verdict: ADMITTED
+Current verdict: ADMITTED for version 0.1.0. Version 0.2.0 is a release candidate and is not yet admitted.
+
+## Version 0.2.0 candidate
+
+Version 0.2.0 adds a Lean formalization of Theorem 1 and Corollary 1.1 in `lean/`. No theorem, lemma or proof of version 0.1.0 changed. The intended DOI route is the GitHub–Zenodo integration used for version 0.1.0.
+
+| Gate | Candidate status |
+|---|---|
+| P1 · Prior work and credit | Pending: a short rescan before the tag. Version 0.2.0 makes no new priority claim. OpenAI's Lean files are credited in the paper and in `lean/NOTICE`. |
+| A1 · Claims and proof | Pass. The author approved the new sentences on 7 December 2026. The theorem statements of version 0.1.0 are unchanged. The coordinator compared every Lean statement with the paper before the proofs were written; the eight statements did not change afterwards. [Lean statement review](audit/lean-fidelity.md) |
+| R1 · Reproducibility and archive | Pending. This repository's Lean workflow must build `lean/` on the candidate commit, with the axiom report in `evidence/lean.txt`. [Verification](VERIFICATION.md) |
+
+## Version 0.1.0
 
 Version 0.1.0 was released, archived and admitted on 7 December 2026 under the project's [public research standard](https://jeff-kline.github.io/posts/research-program/index.html). Admission records the release checks below. Independent expert peer review and external certification of correctness remain outstanding.
 

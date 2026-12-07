@@ -28,13 +28,12 @@
 \setlength{\emergencystretch}{1.2em}
 \title{Ryser's conjecture when the order\\divides the group order}
 \author{Jeffery Kline}
-\date{Version 0.1.0, 7 December 2026\\[3pt]
-  \small\href{https://doi.org/10.5281/zenodo.24911934}{DOI 10.5281/zenodo.24911934}}
+\date{Version 0.2.0, 7 December 2026}
 \begin{document}
 \maketitle
 
 \begin{abstract}
-A difference set in a cyclic group of order $v$, with parameters $(v,k,\lambda)$, has order $n=k-\lambda$. Ryser conjectured that $v$ and $n$ are coprime for every cyclic difference set with $1<k<v-1$. We prove that $n$ does not divide $v$. The case $v=4n$ is the circulant Hadamard conjecture, which OpenAI proved in 2026; the theorem also shows that no cyclic difference set has McFarland parameters $(m^2(m+2),m(m+1),m)$, for any $m\ge2$. If $n$ divides $v$, then $n=m^2$ is a square. For odd $m$, each prime $p$ dividing $m$ carries a sign, $+1$ or $-1$, according as $k\equiv m$ or $k\equiv-m$ modulo the $p$-part of $v$. An alternating product of character values, built on OpenAI's local comparison lemma, forces these signs to be equal. They are equal only for Menon parameters, which the circulant Hadamard theorem excludes, and for McFarland parameters, where a prime of $m+2$ carries the opposite sign. Turyn's parity argument of 1965 excludes even $m$. The sign comparison also applies when $n$ does not divide $v$: it excludes 60 cyclic parameter sets that Gordon's La Jolla Difference Set Repository lists as open, 25 of them through primes that divide $m$.
+A difference set in a cyclic group of order $v$, with parameters $(v,k,\lambda)$, has order $n=k-\lambda$. Ryser conjectured that $v$ and $n$ are coprime for every cyclic difference set with $1<k<v-1$. We prove that $n$ does not divide $v$. The case $v=4n$ is the circulant Hadamard conjecture, which OpenAI proved in 2026; the theorem also shows that no cyclic difference set has McFarland parameters $(m^2(m+2),m(m+1),m)$, for any $m\ge2$. If $n$ divides $v$, then $n=m^2$ is a square. For odd $m$, each prime $p$ dividing $m$ carries a sign, $+1$ or $-1$, according as $k\equiv m$ or $k\equiv-m$ modulo the $p$-part of $v$. An alternating product of character values, built on OpenAI's local comparison lemma, forces these signs to be equal. They are equal only for Menon parameters, which the circulant Hadamard theorem excludes, and for McFarland parameters, where a prime of $m+2$ carries the opposite sign. Turyn's parity argument of 1965 excludes even $m$. The sign comparison also applies when $n$ does not divide $v$: it excludes 60 cyclic parameter sets that Gordon's La Jolla Difference Set Repository lists as open, 25 of them through primes that divide $m$. Theorem~\ref{th:main} and the McFarland corollary are formalized in Lean~4, building on OpenAI's formalization of the circulant Hadamard theorem.
 \end{abstract}
 
 \section{Introduction}
@@ -232,12 +231,15 @@ $v$ & $k$ & $\lambda$ & $m$ & $(v,n)$ & $p,q$ & $s_ps_q$ && $v$ & $k$ & $\lambda
 \item \emph{Split outside primes.} The self-conjugacy hypothesis cannot simply be dropped from Corollary~\ref{cor:pair}. In $\Q(\sqrt{-35})\subset\Q(\zeta_{35})$ the element $y=(1+\sqrt{-35})/6$ has $y\bar y=1$, residue $+1$ above $5$ and $-1$ above $7$, and is not integral at one of the two primes above $3$, which splits in $\Q(\sqrt{-35})$. So the proof cannot dispense with the hypothesis: integrality at such primes is exactly what it supplies.
 \end{enumerate}
 
+\section{Lean formalization}\label{sec:lean}
+The directory \texttt{lean/} of the release repository contains a proof of Theorem~\ref{th:main} and Corollary~\ref{cor:mcfarland} in Lean~4 with Mathlib \cite{lean4,mathlib}. It works in $\Z/v\Z$ and defines a cyclic difference set by counting ordered differences. The formal statements cover Lemma~\ref{lem:param}, the complement, Lemma~\ref{lem:turyn}, Theorem~\ref{th:signs} in the case used in Section~\ref{sec:proof}, and Theorem~\ref{th:main} with its corollary. In that case $S$ consists of the primes of an odd $m$, possibly with one further odd prime not dividing $m$. The self-conjugate form of Theorem~\ref{th:signs} and the exclusions of Sections~\ref{sec:mcfarland} and~\ref{sec:tables} are not formalized. The formal proof of Lemma~\ref{lem:turyn} centres twice the dyadic projection and applies the halving and mod-eight lemmas of \cite{openailean}, instead of Turyn's descent. At the Menon endpoint the formal proof uses OpenAI's Lean proof of the circulant Hadamard theorem \cite{openailean}, whose files are included unmodified. Each formal theorem depends only on Lean's standard axioms.
+
 \section{Computations}\label{sec:comp}
 
 Every count in Sections 6 and 7 is reproduced by scripts in the release repository, which read Gordon's data at revision \texttt{e936aaba} (SHA-256 \texttt{94324d16\ldots}). The scripts implement the sign test of Corollary~\ref{cor:pair}, both of Turyn's tests and the Leung--Schmidt bound, which is checked against the published example in \cite{leungschmidt}. A further script enumerates all parameter sets with $n\mid v$ and $v\le200000$ and confirms the shape given by Lemma~\ref{lem:param} and Proposition~\ref{prop:recurrence}; it finds 291 up to complements. Gordon's repository has 540 cyclic parameter sets with $n\mid v$: 536 marked nonexistent, none known to exist, and four open, namely McFarland parameters with $m=33,35,57$ and Menon parameters with $m=165$. Theorem~\ref{th:main} settles all four. The theorems themselves do not depend on any computation.
 
 \section*{Role of AI}
-AI assisted the derivations, the computer verification, the literature search and the exposition under the author's direction. Process-separated AI reviews checked the proofs and certificates; they are not independent expert peer review, and no independent human expert has examined the proofs. The release repository records the sources, the reviews and their dispositions.
+AI assisted the derivations, the computer verification, the formalization, the literature search and the exposition under the author's direction. The Lean kernel checks the formal proofs; a process-separated AI review compared the formal statements with this paper. Process-separated AI reviews checked the proofs and certificates; they are not independent expert peer review, and no independent human expert has examined the proofs. The release repository records the sources, the reviews and their dispositions.
 
 \begin{thebibliography}{99}
 \bibitem{bg} L.~D. Baumert and D.~M. Gordon, On the existence of cyclic difference sets with small parameters, in \emph{High Primes and Misdemeanours}, Fields Inst. Commun. \textbf{41}, Amer. Math. Soc., 2004, 61--68.
@@ -246,8 +248,10 @@ AI assisted the derivations, the computer verification, the literature search an
 \bibitem{gordon} D.~M. Gordon, La Jolla Difference Set Repository, \url{https://github.com/dmgordo/difference-sets}, revision \texttt{e936aaba}, November 2026.
 \bibitem{kronecker} L.~Kronecker, Zwei S\"atze \"uber Gleichungen mit ganzzahligen Coefficienten, \emph{J. Reine Angew. Math.} \textbf{53} (1857), 173--175.
 \bibitem{lander} E.~S. Lander, \emph{Symmetric Designs: An Algebraic Approach}, London Math. Soc. Lecture Note Ser. \textbf{74}, Cambridge Univ. Press, 1983.
+\bibitem{lean4} L. de Moura and S. Ullrich, \href{https://doi.org/10.1007/978-3-030-79876-5_37}{The Lean~4 theorem prover and programming language}, CADE-28, Lecture Notes in Comput. Sci. 12699 (2021).
 \bibitem{leungschmidt} K.~H. Leung and B.~Schmidt, The field descent method, \emph{Des. Codes Cryptogr.} \textbf{36} (2005), 171--188.
 \bibitem{lms} K.~H. Leung, S.~L. Ma and B.~Schmidt, Nonexistence of abelian difference sets: Lander's conjecture for prime power orders, \emph{Trans. Amer. Math. Soc.} \textbf{356} (2004), 4343--4358.
+\bibitem{mathlib} The mathlib Community, \href{https://doi.org/10.1145/3372885.3373824}{The Lean mathematical library}, CPP 2020.
 \bibitem{mcfarland} R.~L. McFarland, A family of difference sets in non-cyclic groups, \emph{J. Combin. Theory Ser. A} \textbf{15} (1973), 1--10.
 \bibitem{openai} OpenAI, The circulant Hadamard conjecture, preprint, 23 September 2026, \url{https://github.com/openai/math/tree/main/preprints/The-circulant-Hadamard-conjecture-September-23-2026}.
 \bibitem{openailean} OpenAI, Lean~4 formalization of the circulant Hadamard theorem, \texttt{lean/OAI/LinearAlgebra/CirculantHadamard} in \url{https://github.com/openai/math}, commit \texttt{fd4aeeb}, 2026.

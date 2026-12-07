@@ -1,0 +1,20 @@
+Axiom report of `lake build Ryser` (lean/Ryser/Audit.lean and lean/Ryser/ProjectionAudit.lean).
+PRELIMINARY: copied from the development build of the identical sources; to be replaced by the output of this repository's own CI run on the candidate commit.
+
+Ryser/ProjectionAudit.lean:7:0: 'Ryser.integralTwist_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/ProjectionAudit.lean:8:0: 'Ryser.centered_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/ProjectionAudit.lean:9:0: 'Ryser.local_square_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/ProjectionAudit.lean:10:0: 'Ryser.local_int_square_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/ProjectionAudit.lean:11:0: 'Ryser.alternatingProduct_local_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/ProjectionAudit.lean:12:0: 'Ryser.alternatingProduct_root_of_unity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/ProjectionAudit.lean:13:0: 'Ryser.signs_eq_of_local_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/Audit.lean:5:0: 'Ryser.IsCyclicDS' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/Audit.lean:6:0: 'Ryser.lam_lt_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/Audit.lean:7:0: 'Ryser.not_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/Audit.lean:8:0: 'Ryser.not_mcfarland' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/Audit.lean:9:0: 'Ryser.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/Audit.lean:10:0: 'Ryser.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/Audit.lean:11:0: 'Ryser.turyn_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/Audit.lean:12:0: 'Ryser.signs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/Audit.lean:13:0: 'Ryser.menon_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Ryser/Audit.lean:15:0: 'Ryser.ds_signed_edges' depends on axioms: [propext, Classical.choice, Quot.sound]

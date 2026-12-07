@@ -2,11 +2,11 @@
 
 Jeffery Kline
 
-**Status: version 0.1.0 admitted 7 December 2026.** Independent expert review is pending. [Tagged preprint](https://github.com/jeff-kline/ryser-order-divides-group/releases/tag/v0.1.0) · [Version DOI](https://doi.org/10.5281/zenodo.24911934) · [All versions](https://doi.org/10.5281/zenodo.24911933) · [Admission record](ADMISSION.md)
+**Status: version 0.2.0 release candidate, 7 December 2026.** It adds a Lean formalization to version 0.1.0, which was admitted on 7 December 2026. Independent expert review is pending. [Version 0.1.0](https://github.com/jeff-kline/ryser-order-divides-group/releases/tag/v0.1.0) · [Version 0.1.0 DOI](https://doi.org/10.5281/zenodo.24911934) · [All versions](https://doi.org/10.5281/zenodo.24911933) · [Admission record](ADMISSION.md)
 
 A $(v,k,\lambda)$ difference set in a cyclic group of order $v$ is a set of $k$ residues modulo $v$ such that every nonzero residue is a difference of exactly $\lambda$ ordered pairs from the set. Its order is $n=k-\lambda$. Ryser conjectured that $v$ and $n$ are coprime whenever $1<k<v-1$. We prove that $n$ does not divide $v$. The case $v=4n$ is the circulant Hadamard conjecture, which OpenAI proved in September 2026. The theorem also shows that no cyclic difference set has McFarland parameters $(m^2(m+2),m(m+1),m)$, for any $m\ge2$.
 
-If $n$ divides $v$, then $n=m^2$ is a square. For odd $m$, each prime dividing $m$ carries a sign, according as $k\equiv m$ or $k\equiv -m$ modulo that prime's part of $v$. A product of character values forces the signs to agree, and they agree only for Menon and McFarland parameters, which are excluded separately. The same comparison excludes 60 cyclic parameter sets that Gordon's La Jolla Difference Set Repository lists as open.
+If $n$ divides $v$, then $n=m^2$ is a square. For odd $m$, each prime dividing $m$ carries a sign, according as $k\equiv m$ or $k\equiv -m$ modulo that prime's part of $v$. A product of character values forces the signs to agree, and they agree only for Menon and McFarland parameters, which are excluded separately. The same comparison excludes 60 cyclic parameter sets that Gordon's La Jolla Difference Set Repository lists as open. A Lean formalization proves Theorem 1 and the McFarland corollary.
 
 ## What is new
 
@@ -32,15 +32,16 @@ Ryser's conjecture remains open when $n$ and $v$ share a prime but $n$ does not 
 
 | Claim | Status |
 |---|---|
-| Theorem 1, $n$ does not divide $v$ | Proved on paper; uses OpenAI's Theorem 1.1 at the Menon endpoint and OpenAI's Lemma 3.1 |
-| Corollary 1.1, McFarland parameters | Proved on paper; uses OpenAI's Lemma 3.1 |
-| Theorem 2, sign comparison | Proved on paper; uses OpenAI's Lemma 3.1 |
+| Theorem 1, $n$ does not divide $v$ | Proved on paper and in Lean; uses OpenAI's Theorem 1.1 at the Menon endpoint and OpenAI's Lemma 3.1 |
+| Corollary 1.1, McFarland parameters | Proved on paper and in Lean; uses OpenAI's Lemma 3.1 |
+| Theorem 2, sign comparison | Proved on paper; in Lean for the case Theorem 1 uses (the primes of an odd $m$, possibly with one further odd prime) |
+| Lemma 3.1, the parameters | Proved on paper and in Lean |
 | Proposition 3.2, the recurrence | Proved on paper |
-| Lemma 5.1, Turyn's parity argument | Proved on paper, following Turyn |
+| Lemma 5.1, Turyn's parity argument | Proved on paper, following Turyn; in Lean by centring and OpenAI's halving and mod-eight lemmas |
 | Section 6 table, McFarland parameters $m\le3000$ | Certified computation |
 | Section 7, 60 parameter sets | Proved on paper (Corollary 4.2), with a certified computation |
 
-OpenAI's repository [openai/math](https://github.com/openai/math/tree/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/LinearAlgebra/CirculantHadamard) also contains a Lean 4 formalization of its Theorem 1.1 and Lemma 3.1. A Lean formalization of this paper is in progress and is not part of this version.
+The directory [`lean/`](lean/) proves Theorem 1 and Corollary 1.1 in Lean 4 with Mathlib, together with Lemma 3.1, Lemma 5.1, the complement and Theorem 2 in the case Theorem 1 uses. The self-conjugate form of Theorem 2 and the table exclusions are not formalized. At the Menon endpoint the formal proof uses OpenAI's Lean proof of the circulant Hadamard theorem from [openai/math](https://github.com/openai/math/tree/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/LinearAlgebra/CirculantHadamard), whose files are included unmodified under their Apache-2.0 license. Every formal theorem depends only on Lean's standard axioms. [Lean README](lean/README.md) · [Statement review](audit/lean-fidelity.md)
 
 Run `make paper` to rebuild the paper. Run `sh code/fetch_data.sh` once to download the pinned copy of Gordon's data, then `make verify PY=/path/to/python` to rerun every script listed in `code/checks.tsv` and compare it byte for byte with `evidence/`. AI assisted the derivations, checks and exposition under the author's direction. The checks are process-separated AI reviews, not peer review.
 

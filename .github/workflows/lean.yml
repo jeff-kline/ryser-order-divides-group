@@ -1,0 +1,59 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Lean build for the formalization in lean/.
+#
+# Cost controls:
+#   - runs only on pushes to `main` that touch Lean inputs, plus manual reruns;
+#   - a newer push cancels a superseded run;
+#   - builds the named target Ryser (which imports the vendored OAI files it needs);
+#   - no GitHub cache of .lake;
+#   - 30-minute job timeout.
+
+name: lean
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "lean/Ryser/**"
+      - "lean/Ryser.lean"
+      - "lean/OAI/**"
+      - "lean/lakefile.lean"
+      - "lean/lake-manifest.json"
+      - "lean/lean-toolchain"
+      - ".github/workflows/lean.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean
+          auto-config: "false"
+          build: "true"
+          test: "false"
+          lint: "false"
+          build-args: Ryser
+          use-github-cache: "false"
+
+      # Fails the job if any placeholder remains in the new development.
+      - name: Check for placeholders
+        if: always()
+        shell: bash
+        run: |
+          if grep -rn --include='*.lean' -E '\bsorry\b|\badmit\b|native_decide' lean/Ryser.lean lean/Ryser; then
+            echo "placeholders found"; exit 1
+          else
+            echo "No placeholders found"
+          fi
