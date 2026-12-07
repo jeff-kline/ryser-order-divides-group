@@ -8,7 +8,7 @@
 - The PDF has 7 pages, and every embedded font is Type 1.
 - The reference build used pdfTeX 1.40.22 (TeX Live 2021, MacPorts 2021.58693_2) and GNU Make 3.81.
 
-**Lean.** The directory `lean/` builds with `lake build Ryser` (Lean v4.34.1, Mathlib `d13f23b`) in the workflow `.github/workflows/lean.yml`, which also fails on any `sorry`, `admit` or `native_decide` in `lean/Ryser`. The axiom report is in `evidence/lean.txt`: every audited declaration depends only on `propext`, `Classical.choice` and `Quot.sound`. On the candidate commit 26923fa, [run 47743151638](https://github.com/jeff-kline/ryser-order-divides-group/actions/runs/47743151638) built `lean/` in 4.5 minutes, printed this report and found no placeholders. Later commits do not change `lean/`. [Lean README](lean/README.md) · [Statement review](audit/lean-fidelity.md)
+**Lean.** The directory `lean/` builds with `lake build Ryser` (Lean v4.34.1, Mathlib `d13f23b`) in the workflow `.github/workflows/lean.yml`, which also fails on any `sorry`, `admit` or `native_decide` in `lean/Ryser`. The axiom report is in `evidence/lean.txt`: every audited declaration depends only on `propext`, `Classical.choice` and `Quot.sound`. On commit e7dfeda, the last commit that changes `lean/`, [run 47744005688](https://github.com/jeff-kline/ryser-order-divides-group/actions/runs/47744005688) built it in about 4 minutes, printed this report and found no placeholders. An earlier run on 26923fa printed the same report. [Lean README](lean/README.md) · [Statement review](audit/lean-fidelity.md)
 
 **Data.** Gordon's La Jolla Difference Set Repository, `ds.json`.
 - Revision `e936aaba9374a96feb02fb2c1e8e5b68b135c421` of github.com/dmgordo/difference-sets.

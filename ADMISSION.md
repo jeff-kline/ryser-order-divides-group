@@ -10,7 +10,7 @@ Version 0.2.0 adds a Lean formalization of Theorem 1 and Corollary 1.1 in `lean/
 |---|---|
 | P1 · Prior work and credit | Pass. Version 0.2.0 makes no new priority claim; a rescan on 7 December 2026 found no new relevant work. [Prior-art search](audit/p1/search-log.md) OpenAI's Lean files are credited in the paper and in `lean/NOTICE`. |
 | A1 · Claims and proof | Pass. The author approved the new sentences on 7 December 2026. The theorem statements of version 0.1.0 are unchanged. The coordinator compared every Lean statement with the paper before the proofs were written; the eight statements did not change afterwards. [Lean statement review](audit/lean-fidelity.md) |
-| R1 · Reproducibility and archive | Candidate pass; archive pending. This repository's Lean workflow built `lean/` on the candidate commit ([run 47743151638](https://github.com/jeff-kline/ryser-order-divides-group/actions/runs/47743151638)); the axiom report is in `evidence/lean.txt`. `make paper` is byte-reproducible and `make verify` prints ALL MATCH. [Verification](VERIFICATION.md) |
+| R1 · Reproducibility and archive | Candidate pass; archive pending. This repository's Lean workflow built `lean/` at its last change, commit e7dfeda ([run 47744005688](https://github.com/jeff-kline/ryser-order-divides-group/actions/runs/47744005688)); the axiom report is in `evidence/lean.txt`. `make paper` is byte-reproducible and `make verify` prints ALL MATCH. [Verification](VERIFICATION.md) |
 
 ## Version 0.1.0
 
