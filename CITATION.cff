@@ -3,6 +3,8 @@ message: "Please cite the version DOI of the release you use."
 title: "Ryser's conjecture when the order divides the group order"
 type: software
 version: 0.3.0
+doi: "10.5281/zenodo.24916608"
+date-released: 2026-12-07
 authors:
   - family-names: Kline
     given-names: Jeffery

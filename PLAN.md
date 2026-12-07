@@ -1,6 +1,6 @@
 # Release plan
 
-State: v0.2.0 ADMITTED 7 December 2026 (Lean formalization in `lean/`); v0.1.0 ADMITTED the same day.
+State: v0.3.0 ADMITTED 7 December 2026 (groups with a cyclic quotient); v0.2.0 (Lean) and v0.1.0 ADMITTED the same day.
 
 Owners:
 - Root agent (Claude): edits, integration, dispositions.
@@ -18,14 +18,14 @@ Owners:
 
 ## Version 0.3.0: groups with a cyclic quotient
 
-State: CANDIDATE (7 December 2026). Source: the author's fast-follow lanes L1 to L4 (L2 cold exam: 17 VERIFIED, 0 BROKEN, 0 GAP).
+State: ADMITTED 7 December 2026. Source: the author's fast-follow lanes L1 to L4 (L2 cold exam: 17 VERIFIED, 0 BROKEN, 0 GAP).
 
 1. [x] Paper Section 6 (Lemma 6.1, Theorem 3, Lemma 6.2, Theorem 4, proof of Corollary 1.2); abstract, introduction, tables, Lean and computations sections. `lean/` unchanged.
 2. [x] `code/group_table.py` with `evidence/group_table.log` and `evidence/group-exclusions.tsv`; `make verify` ALL MATCH. Counts agree key for key with lane L4's independent implementation.
 3. [x] Prose checkpoint: the author approves the new abstract, introduction and README sentences.
 4. [x] Audits, read-only, after the prose freeze: Section 6 proofs against the text; an independent check of Giraudin's Corollary 3; computations and claims, rendering and privacy.
 5. [x] P1 rescan for the new statements.
-6. [ ] Candidate records (README status, CITATION, ADMISSION, CORRECTIONS, VERIFICATION, MANIFEST); candidate commit and push on the author's approval.
-7. [ ] Tag, release, Zenodo, site DOI switch, admission, each on the author's approval.
+6. [x] Candidate records (README status, CITATION, ADMISSION, CORRECTIONS, VERIFICATION, MANIFEST); candidate commit and push on the author's approval.
+7. [x] Tag, release, Zenodo, site DOI switch, admission, each on the author's approval.
 
 Gates: P1 (prior work), A1 (claims and proof), R1 (release and stewardship); see ADMISSION.md.

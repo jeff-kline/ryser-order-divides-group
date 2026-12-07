@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: version 0.3.0 release candidate, 7 December 2026.** It extends the sign comparison to groups with a cyclic quotient. Version 0.2.0 was admitted on 7 December 2026. Independent expert review is pending. [Version 0.2.0](https://github.com/jeff-kline/ryser-order-divides-group/releases/tag/v0.2.0) · [Version 0.2.0 DOI](https://doi.org/10.5281/zenodo.24915578) · [All versions](https://doi.org/10.5281/zenodo.24911933) · [Admission record](ADMISSION.md)
+**Status: version 0.3.0 admitted 7 December 2026.** It extends the sign comparison to groups with a cyclic quotient. Independent expert review is pending. [Tagged preprint](https://github.com/jeff-kline/ryser-order-divides-group/releases/tag/v0.3.0) · [Version DOI](https://doi.org/10.5281/zenodo.24916608) · [All versions](https://doi.org/10.5281/zenodo.24911933) · [Admission record](ADMISSION.md)
 
 A $(v,k,\lambda)$ difference set in a cyclic group of order $v$ is a set of $k$ residues modulo $v$ such that every nonzero residue is a difference of exactly $\lambda$ ordered pairs from the set. Its order is $n=k-\lambda$. Ryser conjectured that $v$ and $n$ are coprime whenever $1<k<v-1$. We prove that $n$ does not divide $v$. The case $v=4n$ is the circulant Hadamard conjecture, which OpenAI proved in September 2026. The theorem also shows that no cyclic difference set has McFarland parameters $(m^2(m+2),m(m+1),m)$, for any $m\ge2$.
 
@@ -59,6 +59,6 @@ The repository is licensed under GPL-3.0-only.
 
 ## Citation
 
-Jeffery Kline. *Ryser's conjecture when the order divides the group order*. Version 0.2.0, 7 December 2026. [DOI 10.5281/zenodo.24915578](https://doi.org/10.5281/zenodo.24915578)
+Jeffery Kline. *Ryser's conjecture when the order divides the group order*. Version 0.3.0, 7 December 2026. [DOI 10.5281/zenodo.24916608](https://doi.org/10.5281/zenodo.24916608)
 
 [Citation metadata](CITATION.cff) · [Corrections and version history](CORRECTIONS.md)
