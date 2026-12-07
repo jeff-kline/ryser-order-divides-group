@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: release candidate for version 0.1.0, not yet archived.** Independent expert review is pending.
+**Status: version 0.1.0 admitted 7 December 2026.** Independent expert review is pending. [Tagged preprint](https://github.com/jeff-kline/ryser-order-divides-group/releases/tag/v0.1.0) · [Version DOI](https://doi.org/10.5281/zenodo.24911934) · [All versions](https://doi.org/10.5281/zenodo.24911933) · [Admission record](ADMISSION.md)
 
 A $(v,k,\lambda)$ difference set in a cyclic group of order $v$ is a set of $k$ residues modulo $v$ such that every nonzero residue is a difference of exactly $\lambda$ ordered pairs from the set. Its order is $n=k-\lambda$. Ryser conjectured that $v$ and $n$ are coprime whenever $1<k<v-1$. We prove that $n$ does not divide $v$. The case $v=4n$ is the circulant Hadamard conjecture, which OpenAI proved in September 2026. The theorem also shows that no cyclic difference set has McFarland parameters $(m^2(m+2),m(m+1),m)$, for any $m\ge2$.
 
@@ -48,6 +48,6 @@ The repository is licensed under GPL-3.0-only.
 
 ## Citation
 
-Jeffery Kline. *Ryser's conjecture when the order divides the group order*. Version 0.1.0. DOI pending.
+Jeffery Kline. *Ryser's conjecture when the order divides the group order*. Version 0.1.0, 7 December 2026. [DOI 10.5281/zenodo.24911934](https://doi.org/10.5281/zenodo.24911934)
 
 [Citation metadata](CITATION.cff) · [Corrections and version history](CORRECTIONS.md)
