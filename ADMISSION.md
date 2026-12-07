@@ -18,6 +18,7 @@ Version 0.3.0 adds Section 6 on groups with a cyclic quotient: Theorem 3, Lemma 
 |---|---|
 | Release | [v0.3.0](https://github.com/jeff-kline/ryser-order-divides-group/releases/tag/v0.3.0) at [f7c4e2c15d3a43431da23e6b2d664c9192d5cd2f](https://github.com/jeff-kline/ryser-order-divides-group/commit/f7c4e2c15d3a43431da23e6b2d664c9192d5cd2f) |
 | Version DOI | [10.5281/zenodo.24916608](https://doi.org/10.5281/zenodo.24916608) |
+| Hexagon deposit | [hexagon:2612.00705v1](https://hexagonmath.org/2612.00705v1), published 7 December 2026 under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The published PDF text matches the DOI-bearing reading copy after removing whitespace and the Hexagon stamp. |
 | All-versions DOI | [10.5281/zenodo.24911933](https://doi.org/10.5281/zenodo.24911933) |
 | Zenodo file | `jeff-kline/ryser-order-divides-group-v0.3.0.zip`, 863060 bytes. [Public record](https://zenodo.org/records/24916608) |
 | SHA-256 | `cd882a0595e0f2e96a22a3678db631ceba79e6aa86e11587918d51dbfd1be564` |
