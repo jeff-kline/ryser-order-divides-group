@@ -1,0 +1,269 @@
+### 2026-12-07T01:20:30Z gh search repos butson --limit 10
+zblore/butson-hadamard-lean	Butson's prime divisibility theorem for Butson-type Hadamard matrices, in Lean 4	public	2026-11-23T19:33:55Z
+arw12625/ButsonMatrices	Code for finding Complex Hadamard Matrices of the Butson type.	public	2016-06-22T00:15:48Z
+alexbutson/alex-butson-consulting	Alex Butson Consulting website	public	2026-04-17T15:54:10Z
+butsonc/butsonc	Config files for my GitHub profile.	public	2022-08-05T18:23:21Z
+Butsons/Butsons	Config files for my GitHub profile.	public	2026-03-05T04:37:34Z
+butson/butson.github.io		public	2023-11-27T23:36:52Z
+yooeonwoo/butson-hadamard-lean	Butson-Type Hadamard Matrices: Prime Divisibility and Universal-Existence Disproof in Lean 4	public	2026-11-30T04:54:33Z
+sashakolpakov/butson_towers	Exact scalar restriction towers, flat Hadamard constructions, and Lean verification	public	2026-11-28T00:35:50Z
+omar7550/butson-bh-19-15-nonexistence	Computer-assisted proof that no Butson Hadamard matrix BH(19,15) exists: note, certificates, two implementations, one-command verification	public	2026-11-30T16:10:30Z
+acprk/butson-hadamard-prime-once	Group-invariant Butson Hadamard matrices: a prime dividing the order exactly once (Lean 4 + paper)	public	2026-10-10T06:21:58Z
+exit=0
+### 2026-12-07T01:20:38Z gh search code Ryser difference conjecture --limit 30
+lefttosolve2/open-math-agents:statements/wp-lander-s-conjecture.lean: # Lander's conjecture
+lefttosolve2/open-math-agents:statements/wp-lander-s-conjecture.lean: Source: https://en.wikipedia.org/wiki/Difference_set#Ryser_and_Lander_conjectures
+openai/math:preprints/The-circulant-Hadamard-conjecture-September-23-2026/build/references.bib: title = {Character sums and difference sets},
+openai/math:preprints/The-circulant-Hadamard-conjecture-September-23-2026/build/references.bib: @book{Ryser1963,
+openai/math:preprints/The-circulant-Hadamard-conjecture-September-23-2026/build/references.bib: author = {Ryser, Herbert John},
+openai/math:preprints/The-circulant-Hadamard-conjecture-September-23-2026/build/sections/introduction.tex: The circulant Hadamard conjecture, traditionally attributed to Ryser
+openai/math:preprints/The-circulant-Hadamard-conjecture-September-23-2026/build/sections/introduction.tex: \cite{Ryser1963,LeungSchmidt2012}, asserts that the only possible
+openai/math:preprints/The-circulant-Hadamard-conjecture-September-23-2026/build/sections/introduction.tex: orders are \(1\) and \(4\). We prove this conjecture.
+openai/math:overview.tex: \resultentry{059}{Counterexamples to Zariski's multiplicity conjecture}{Disproves Zariski's multiplicity conjecture by constructing reduced holomorphic hypersurface germs that are ambiently homeomorphic but have different multiplicities. The examples include hypersurfaces in $\mathbb C^4$ with isolated critical points and multiplicities four and five.}{\href{https://github.com/openai/math/blob/main/preprints/Ambiently-homeomorphic-isolated-hypersurfaces-of-multiplicities-two-and-three-September-24-2026/paper.pdf}{Multiplicities two and three}\enspace\textperiodcentered\enspace\href{https://github.com/openai/math/blob/main/preprints/Ambiently-homeomorphic-isolated-hypersurface-germs-in-C4-with-multiplicities-four-and-five-September-27-2026/paper.pdf}{Multiplicities four and five}}
+openai/math:overview.tex: \resultentry{182}{Power savings for polynomial-difference-free sets}{For every fixed intersective integer polynomial $h$ of degree $k\ge2$ with positive leading coefficient, proves that a subset of $\{1,\ldots,N\}$ avoiding nonzero values $h(1),h(2),\ldots$ as differences has size $O_h(N^{1-c_k})$, with $c_k>0$ depending only on degree. Here intersective means having a root modulo every modulus. For prime arguments, a power saving also holds when $h$ has a unit root modulo every modulus, with exponent allowed to depend on $h$.}{\href{https://github.com/openai/math/blob/main/preprints/A-power-saving-for-intersective-polynomial-differences-with-an-exponent-depending-only-on-the-degree-October-5-2026/power-saving-intersective-polynomial-differences.pdf}{A power saving for intersective polynomial differences with an exponent depending only on the degree}\enspace\textperiodcentered\enspace\href{https://github.com/openai/math/blob/main/preprints/A-Power-Saving-for-Polynomial-Differences-at-Prime-Arguments-October-5-2026/prime-argument-polynomial-differences.pdf}{A Power Saving for Polynomial Differences at Prime Arguments}\enspace\textperiodcentered\enspace\href{https://github.com/openai/math/blob/main/preprints/A-power-saving-for-square-difference-free-sets-September-24-2026/paper.pdf}{A power saving for square-difference-free sets}}
+SAIRcompetition/mathathon-judge:problems_ai/076-the-circulant-hadamard-conjecture.md: (1) OpenAI, The circulant Hadamard conjecture (23 September 2026), https://github.com/openai/math/tree/main/preprints/The-circulant-Hadamard-conjecture-September-23-2026 (2) R. Turyn, Character sums and difference sets, Pacific J. Math. 15 (1965), 319–346. (3) B. Schmidt, Cyclotomic integers and finite geometry, J. AMS 12 (1999), 929–952.
+SAIRcompetition/mathathon-judge:problems_ai/076-the-circulant-hadamard-conjecture.md: - **Status:** Proved in a September 2026 preprint by OpenAI that is not yet refereed; the conjecture is traditionally attributed to H. J. Ryser (1963).
+mxym/math:research/written-breadth-20261014/exploration/minc_sixth_coefficient_obstruction.py: def ryser(A):
+plasma-ai/erdos:library/polynomials/openai_2026_circulant_hadamard_conjecture/theorem_1_1.md: conjecture, "traditionally attributed to Ryser", and claims to prove it. The
+plasma-ai/erdos:library/polynomials/openai_2026_circulant_hadamard_conjecture/theorem_1_1.md: two examples (p. 11). Through the difference-set equivalence recorded in the
+plasma-ai/erdos:library/polynomials/openai_2026_circulant_hadamard_conjecture/theorem_1_1.md: introduction (p. 2), the theorem is also the claim that no cyclic difference
+openai/math:lean/OAI.lean: import OAI.AlgebraicGeometry.HodgeConjecture.CMExtraction.GaloisSigns
+openai/math:lean/OAI.lean: import OAI.AlgebraicGeometry.HodgeConjecture.MainSubmission
+openai/math:lean/OAI.lean: import OAI.Combinatorics.Ryser.Main
+openai/math:lean/OAI.lean: import OAI.Combinatorics.Ryser.OddExtensions
+mxym/math:research/written-breadth-20261014/exploration/ryser_nonlocal_search.cpp: // Bounded exact discovery for the complete Ryser design minimum conjecture.
+mxym/math:research/written-breadth-20261014/exploration/ryser_nonlocal_search.cpp: // Every permanent and two-switch difference is integer; randomness discovers only.
+plasma-ai/erdos:library/polynomials/openai_2026_circulant_hadamard_conjecture/_index.md: $P_h(t)=0$ for $1\le t<n$. States the conjecture, attributed to Ryser, as
+plasma-ai/erdos:library/polynomials/openai_2026_circulant_hadamard_conjecture/_index.md: [[polynomials/openai_2026_circulant_hadamard_conjecture/theorem_1_1|Theorem 1.1]]:
+plasma-ai/erdos:library/polynomials/openai_2026_circulant_hadamard_conjecture/_index.md: equivalence with cyclic difference sets of parameters
+plasma-ai/erdos:library/polynomials/openai_2026_circulant_hadamard_conjecture/openai_2026_circulant_hadamard_conjecture.md: **[11]** Ronald Orozco López. Proof of the circulant Hadamard conjecture, 2019. arXiv:1907.12683v3.
+plasma-ai/erdos:library/polynomials/openai_2026_circulant_hadamard_conjecture/openai_2026_circulant_hadamard_conjecture.md: **[17]** Richard J. Turyn. Character sums and difference sets. *Pacific Journal of Mathematics*, 15(1):319–346, 1965.
+lefttosolve2/open-math-agents:proofs/wpc-crouzeix-conjecture.lean: import OMAStatements.S_wpc_crouzeix_conjecture
+yao8839836/text_gcn:data/corpus/dblp_vocab.txt: difference
+yao8839836/text_gcn:data/corpus/dblp_vocab.txt: ryser
+qedavid/solverz:problems/signed-difference-sets/reviews/R95.md: **Lander's conjecture** (Lander 1983, *Symmetric Designs*, p. 224, as quoted by LMS 2004/2009): an abelian group with a cyclic
+qedavid/solverz:problems/signed-difference-sets/reviews/R95.md: Sylow p-subgroup has no difference set of order divisible by p. Ryser's conjecture (cyclic groups: gcd(v, n) = 1) is a special case.
+qedavid/solverz:problems/signed-difference-sets/reviews/R95.md: - Turyn 1965: Ryser/Lander under the self-conjugacy assumption (LMS 2004 §1; Osifodunrin 2012 §1).
+qedavid/solverz:problems/signed-difference-sets/reviews/R95.md: - Leung–Ma–Schmidt 2004 (Trans. AMS 356, 4343–4358): Lander's conjecture for n a power of a prime > 3. LMS 2004 §8: for p = 3
+bespokelabsai/conjecture-bench:problems/tables/kind-conjecture.csv: cb-0064,conjecture,Kalai \(3^d\)-faces,original-100-inventory,,open
+bespokelabsai/conjecture-bench:problems/tables/kind-conjecture.csv: cb-0065,conjecture,Gilbreath–Proth prime differences,original-100-inventory,,open
+bespokelabsai/conjecture-bench:problems/tables/kind-conjecture.csv: cb-0071,conjecture,Ryser’s \(r\)-partite hypergraph conjecture,original-100-inventory,,open
+bespokelabsai/conjecture-bench-old:docs/open_conjecture_candidates_100.md: | 65 | **Gilbreath–Proth prime differences** · François Proth, 1878; rediscovered 1958 | A finite initial segment of consecutive primes whose iterated absolute-difference triangle has a leftmost entry other than one. Certified prime enumeration and deterministic differences give a total but potentially huge verifier; verifier tier **B**. | [Peer-reviewed verification reaches primes \(\le10^{13}\)](https://link.springer.com/article/10.1007/s00208-023-02579-w); a [2025 preprint reports \(10^{14}\)](https://arxiv.org/abs/2510.06688). Difference-table stabilization offers discrete pruning and absorbing-pattern heuristics. |
+bespokelabsai/conjecture-bench-old:docs/open_conjecture_candidates_100.md: | 70 | **Conforti–Cornuéjols replication conjecture · 1993.** It says every clutter with the packing property has the max-flow min-cut property ([attribution and status](https://arxiv.org/abs/2606.16543)). | **Tier C.** Find a finite clutter whose every minor packs but which fails MFMC for an integral weight. Exact LP/ILP certificates verify all minors. | A 2026 computation covers at most 10 elements and cuboids through degree 9; minor-minimality sharply prunes search. |
+bespokelabsai/conjecture-bench-old:docs/open_conjecture_candidates_100.md: | 71 | **Ryser’s \(r\)-partite hypergraph conjecture · 1971.** It first appeared in Henderson’s thesis ([history](https://dwest.web.illinois.edu/regs/jones.html)). | **Tier B.** Exhibit a finite \(r\)-uniform, \(r\)-partite hypergraph with transversal number \(\tau>(r-1)\nu\). Exact subset enumeration computes both the minimum transversal and maximum matching. | Proved for \(r=3\); \(r=4\) is the first open target, with useful incidence symmetries. |
+qpwo/ezmath2:ryser_covering_counterexample_original.txt: ==== BEGIN A-Counterexample-to-Rysers-Covering-Conjecture//incidence.tex ====
+qpwo/ezmath2:ryser_covering_counterexample_original.txt: ==== END A-Counterexample-to-Rysers-Covering-Conjecture//references.bib ====
+qedavid/solverz:problems/signed-difference-sets/reviews/R109.md: - Verdict: SURVIVES (Lean and an independent check of all four sets; sweep over 525 objects). Fixes: the Second Multiplier Theorem also fails (N21455, t = 7, n1 = 49 > 17); "even with gcd(v,n) = 1" for Hall at lambda != 0 is false (N31752 has gcd 49); "only McFarland survives" unjustified (McFarland full form plausibly survives); Hall citation is Hall-Ryser 1951, not Hall 1947.
+qedavid/solverz:problems/signed-difference-sets/reviews/R109.md: # Review of C108 (Hall's First Multiplier Theorem and the multiplier conjecture fail for SDS), 2026-11-29
+elder-plinius/V3R1T4S:known-unknowns/erdos-and-proofs/erdos-723-projective-plane-order-12.md: Must every finite projective plane have prime-power order? Orders 6 and 14 are ruled out by Bruck-Ryser-Chowla, order 10 by Lam's computer search, and the conjecture is proved for n <= 11. Order 12 is the smallest open case. A plane of order 12 is equivalent to 11 MOLS of order 12. The best known count of MOLS of order 12 is N(12) >= 5 per the Handbook table (not live-verified by the auditor; the verifier must confirm against the current Colbourn-Dinitz tables).
+lefttosolve2/open-math-agents:proofs/wpc-crouzeix-conjecture.R1.H2.lean: -- proofs/wpc-crouzeix-conjecture.lean of this repository (credit line there: none; author per its git history on main),
+lefttosolve2/open-math-agents:proofs/wpc-crouzeix-conjecture.R1.H2.lean: theorem diskMobius_difference (a z : ℂ) :
+tadamcz/autoformalization-results:data/entries/wp-landers-conjecture.json: "text": "/-!\n# Lander's conjecture\n\nA $(v, k, λ)$-difference set is a subset $D$ of size $k$ of a group $G$ of order $v$ such that\nevery non-identity element of $G$ can be written as $d_1 d_2^{-1}$ with $d_1, d_2 ∈ D$ in exactly\n$λ$ ways. Its *order* is $n = k - λ$.\n\nLander's conjecture (1983) asks: if an abelian group of order $v$ contains a difference set of\norder $n$, and a prime $p$ divides both $v$ and $n$, must the Sylow $p$-subgroup be non-cyclic?\nIt implies Ryser's cyclic difference-set conjecture, and hence the circulant Hadamard conjecture.\n\nThe matrix form of the circulant Hadamard conjecture is stated in\n`FormalConjectures.Arxiv.«2402.13202».CirculantHadamard`.\n\n*References:*\n* [Wikipedia, Difference set](https://en.wikipedia.org/wiki/Difference_set%23Ryser_and_Lander_conjectures)\n* [Wikipedia, List of unsolved problems in mathematics](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)\n* E. S. Lander, *Symmetric Designs: An Algebraic Approach*, Cambridge University Press, 1983.\n* L. D. Baumert, D. M. Gordon, *On the existence of cyclic difference sets with small parameters*,\n  [arXiv:math/0304502](https://arxiv.org/abs/math/0304502)\n-/\n\n"
+facebookresearch/atlas-lean:blueprint/roadmap/Combinatorics/designs-latin-squares/README.md: Block designs, Steiner systems, pairwise balanced designs and linear spaces, Latin squares and transversals, Hadamard and partial Hadamard matrices, magic squares, 0-1 matrices with prescribed margins (Gale–Ryser), binary matrices up to rotation, and sign tables from determinant-moment expansions; cyclic difference sets go to Sidon sets and difference sets.
+facebookresearch/atlas-lean:blueprint/roadmap/Combinatorics/designs-latin-squares/README.md: - [Gale–Ryser theorem](gale-ryser-theorem/README.md)
+mxym/math:research/written-breadth-20261014/FULL_RYSER_DESIGN_ATTEMPT.md: not a counterexample to Ryser. The independent weighted-rook verifier binds
+mxym/math:research/written-breadth-20261014/FULL_RYSER_DESIGN_ATTEMPT.md: route and is not a Ryser counterexample or a solved major conjecture.
+qpwo/ezmath2:ryser_prime_order_counterexamples_original.txt: ==== BEGIN Balanced-Counterexamples-to-Rysers-Conjecture-at-Prime-Orders//deletion.tex ====
+qpwo/ezmath2:ryser_prime_order_counterexamples_original.txt: the chosen slot also disappears.  We show that this difference leaves a
+ajb2969/MLInformationRetrieval:html_documents/Difference_set.html: <math display="inline" id="Difference_set:48">
+ajb2969/MLInformationRetrieval:html_documents/Difference_set.html: <p>It has been conjectured that if <em>p</em> is a prime dividing
+lefttosolve2/open-math-agents:data/sources/wikipedia_unsolved.wiki: * [[Grothendieck–Katz p-curvature conjecture]]: a conjectured [[Hasse principle|local–global principle]] for [[Linear differential equation|linear ordinary differential equations]].
+lefttosolve2/open-math-agents:data/sources/wikipedia_unsolved.wiki: * [[Hadamard conjecture]]: for every positive integer <math>k</math>, a [[Hadamard matrix]] of order <math>4k</math> exists.{{efn|Constructions are now known for every order below 2000 divisible by 4. In August 2026, Levent Alpöge, Philippe Voinov and Saul Reynolds-Haertle announced matrices for the twelve remaining unknown orders below 2000, the smallest of which, 668, had been open since 2005.<ref>{{cite web |last=Weisstein |first=Eric W. |title=Hadamard Matrix |url=https://mathworld.wolfram.com/HadamardMatrix.html |website=MathWorld |access-date=2026-09-10}}</ref>}}
+lefttosolve2/open-math-agents:data/sources/wikipedia_unsolved.wiki: ** [[Williamson conjecture]]: the problem of finding Williamson matrices, which can be used to construct Hadamard matrices.
+lefttosolve2/open-math-agents:data/sources/wikipedia_unsolved.wiki: ** [[Difference set#Ryser and Lander conjectures|Lander's conjecture]]: if an abelian group of order <math>v</math> contains a difference set of order <math>n</math>, and a prime <math>p</math> divides both <math>v</math> and <math>n</math>, must the Sylow <math>p</math>-subgroup be non-cyclic? This implies Ryser's cyclic difference-set conjecture, and hence the circulant Hadamard conjecture.
+lefttosolve2/open-math-agents:data/sources/wikipedia_unsolved.wiki: ** [[Ryser's conjecture on circulant Hadamard matrices]]: no real circulant Hadamard matrix has order greater than 4.
+lefttosolve2/open-math-agents:data/sources/wikipedia_unsolved.wiki: *** [[Barker code#Barker sequence conjecture|Barker sequence conjecture]]: no Barker sequence has length greater than 13; equivalently, none has even length greater than 4.<ref>{{cite journal |last1=Schmidt |first1=Kai-Uwe |last2=Willms |first2=Jürgen |title=Barker sequences of odd length |journal=Designs, Codes and Cryptography |volume=80 |issue=2 |pages=409–414 |year=2016 |doi=10.1007/s10623-015-0104-4}}</ref>
+tadamcz/autoformalization-results:data/alts/wp-landers-conjecture.json: "landers_conjecture": "/--\n**Lander's conjecture.** Let $D$ be a nontrivial $(v,k,\\lambda)$ difference set in a finite\nabelian group $G$, and let its order be $n=k-\\lambda$. If a prime $p$ divides both $v$ and $n$,\nthen the Sylow $p$-subgroup of $G$ is not cyclic. Nontriviality is expressed by $0<k<v$ and\nexcludes $D=G$, whose order would be zero.\n-/\n@[category research open, AMS 5 20]\ntheorem landers_conjecture {G : Type*} [CommGroup G] [Finite G] (D : Set G) (k l p : ℕ)\n    (hD : IsDifferenceSet D k l) (hk : 0 < k) (hkv : k < Nat.card G) (hp : p.Prime)\n    (hpv : p ∣ Nat.card G) (hpn : p ∣ k - l) (P : Sylow p G) :\n    ¬IsCyclic P := by\n  sorry",
+tadamcz/autoformalization-results:data/alts/wp-landers-conjecture.json: "landers_conjecture.variants.circulant_hadamard": "/--\n**The circulant Hadamard conjecture, in difference-set form.** For every $u>1$, no finite cyclic\ngroup of order $4u^2$ contains a difference set with Menon--Hadamard parameters\n$(4u^2,2u^2-u,u^2-u)$. Such a difference set has order $u^2$, so this is the corresponding\nspecial case of Ryser's cyclic difference-set conjecture (equivalently, there is no circulant\nHadamard matrix of order greater than $4$).\n-/\n@[category research open, AMS 5 20]\ntheorem landers_conjecture.variants.circulant_hadamard :\n    ∀ (u : ℕ), 1 < u → ∀ {G : Type*} [Group G] [Finite G] [IsCyclic G],\n      Nat.card G = 4 * u ^ 2 →\n        ¬∃ D : Set G, IsDifferenceSet D (2 * u ^ 2 - u) (u ^ 2 - u) := by\n  sorry",
+tadamcz/autoformalization-results:data/alts/wp-landers-conjecture.json: "landers_conjecture.variants.ryser": "/--\n**Ryser's cyclic difference-set conjecture.** Every nontrivial $(v,k,\\lambda)$ difference set in\na finite cyclic group has order $n=k-\\lambda$ coprime to $v$. Nontriviality is expressed by\n$0<k<v$.\n-/\n@[category research open, AMS 5 20]\ntheorem landers_conjecture.variants.ryser {G : Type*} [Group G] [Finite G] [IsCyclic G]\n    (D : Set G) (k l : ℕ) (hD : IsDifferenceSet D k l) (hk : 0 < k)\n    (hkv : k < Nat.card G) :\n    Nat.Coprime (Nat.card G) (k - l) := by\n  sorry"
+zzllrr/mather:js/htm/wiki/dictionary/glossary.js: Gale-Ryser Theorem
+zzllrr/mather:js/htm/wiki/dictionary/glossary.js: Difference Distribution
+siddhartha-gadgil/LeanAide:data/mathematics_keywords.txt: antidifference
+siddhartha-gadgil/LeanAide:data/mathematics_keywords.txt: honeycomb_conjecture
+siddhartha-gadgil/LeanAide:data/mathematics_keywords.txt: Collatz_conjecture
+qedavid/solverz:problems/signed-difference-sets/reviews/R107/report.md: - A 2026 GitHub item (lefttosolve2/open-math-agents PR #1976, merged 2026-11-28) is only a Lean statement of Lander's conjecture, no proof; not evidence.
+qedavid/solverz:problems/signed-difference-sets/reviews/R107/report.md: - Tangential, not about case (i): a September 2026 AI-assisted proof of Ryser's circulant Hadamard conjecture (github.com/openai/math, CONTENTS.md item 179; arXiv 2302.08346v2 links it;
+qedavid/solverz:problems/signed-difference-sets/reviews/R107/report.md: a grep of that repo's CONTENTS.md for Lander / difference set / weighing / Sylow finds nothing.
+qedavid/solverz:problems/signed-difference-sets/reviews/R107/report.md: - Follow-up promised but not found: FLSS 2014 (library L42, Remark 5.2): "Let G ... contain a difference set D of order n. Let p be a prime dividing v and n, and suppose the
+exit=0
+### 2026-12-07T01:20:53Z gh search code McFarland difference cyclic --limit 30
+dzackgarza/sage-stubs:sage-stubs/combinat/designs/difference_family.pyi: def one_cyclic_tiling(A: list[int], n: int) -> list[int]: ...
+dzackgarza/sage-stubs:sage-stubs/combinat/designs/difference_family.pyi: def are_mcfarland_1973_parameters(
+MajoranaOedipus/types-sagemath:typings/sage/combinat/designs/difference_family.pyi: .. [McF1973] Robert L. McFarland
+MajoranaOedipus/types-sagemath:typings/sage/combinat/designs/difference_family.pyi: "A family of difference sets in non-cyclic groups"
+ajb2969/MLInformationRetrieval:html_documents/Difference_set.html: <math display="inline" id="Difference_set:57">
+ajb2969/MLInformationRetrieval:html_documents/Difference_set.html: <p>The systematic use of cyclic difference sets and methods for the construction of symmetric block designs dates back to <a href="R._C._Bose" title="wikilink">R. C. Bose</a> and a seminal paper of his in 1939.<a class="footnoteRef" href="#fn12" id="fnref12"><sup>12</sup></a> However, various examples appeared earlier than this, such as the "Paley Difference Sets" which date back to 1933.<a class="footnoteRef" href="#fn13" id="fnref13"><sup>13</sup></a> The generalization of the cyclic difference set concept to more general groups is due to <a href="Richard_Bruck" title="wikilink">R.H. Bruck</a><a class="footnoteRef" href="#fn14" id="fnref14"><sup>14</sup></a> in 1955.<a class="footnoteRef" href="#fn15" id="fnref15"><sup>15</sup></a> Multipliers were introduced by <a href="Marshall_Hall_(mathematician)" title="wikilink">Marshall Hall Jr.</a><a class="footnoteRef" href="#fn16" id="fnref16"><sup>16</sup></a> in 1947.<a class="footnoteRef" href="#fn17" id="fnref17"><sup>17</sup></a></p>
+BrentBaccala/sage:src/sage/combinat/designs/difference_family.py: tiling = one_cyclic_tiling(logA, c)
+BrentBaccala/sage:src/sage/combinat/designs/difference_family.py: def are_mcfarland_1973_parameters(v, k, lmbda, return_parameters=False):
+kei825/open-questions-2026:space/difference-set-243/ds_cnf.py: CNF generator for (v,k,lambda) difference sets in an abelian group
+kei825/open-questions-2026:space/difference-set-243/ds_cnf.py: (D is assumed to be the translate fixed by t; McFarland-Rice).
+kei825/open-questions-2026:space/difference-set-243/ds_cnf.py: * For every cyclic quotient G/H (H = kernel of a nontrivial character),
+pgxiao/cutting-plane-method:src/sage/combinat/designs/difference_family.py: tiling = one_cyclic_tiling(logA, c)
+pgxiao/cutting-plane-method:src/sage/combinat/designs/difference_family.py: def are_mcfarland_1973_parameters(v, k, lmbda, return_parameters=False):
+kei825/open-questions-2026:space/difference-set-243/README.md: **Step 1 (61 is a multiplier).** First Multiplier Theorem (Hall 1947 for cyclic groups; for abelian groups see e.g. Beth–Jungnickel–Lenz, *Design Theory*, Ch. VI): if p is a prime with p | n, gcd(p, v) = 1 and p > λ, then for every difference set D the set pD = {pd} is a translate D + g. Here p = 61 = n, gcd(61, 243) = 1 and 61 > 60.
+kei825/open-questions-2026:space/difference-set-243/README.md: **Step 2 (a translate fixed by 61; McFarland–Rice).** Let s(D) = Σ_{d∈D} d ∈ G. A translate of D is again a difference set, and s(D + g) = s(D) + k·g. Since gcd(k, |G|) = gcd(121, 243) = 1, multiplication by k is a bijection of G, so some translate has s(D) = 0. Replace D by it. If 61D = D + h, take sums of both sides: 61·s(D) = s(D) + k·h. This gives 0 = k·h, so h = 0. Hence **61D = D**.
+yao8839836/text_gcn:data/corpus/dblp_vocab.txt: cyclic
+yao8839836/text_gcn:data/corpus/dblp_vocab.txt: mcfarland
+emes4/gsoc:src/sage/combinat/designs/difference_family.py: tiling = one_cyclic_tiling(logA, c)
+emes4/gsoc:src/sage/combinat/designs/difference_family.py: def are_mcfarland_1973_parameters(v, k, lmbda, return_parameters=False):
+Ivo-Maffei/DistanceRegular:src/sage/combinat/designs/difference_family.py: tiling = one_cyclic_tiling(logA, c)
+Ivo-Maffei/DistanceRegular:src/sage/combinat/designs/difference_family.py: def are_mcfarland_1973_parameters(v, k, lmbda, return_parameters=False):
+qedavid/solverz:problems/signed-difference-sets/reviews/R29.md: - Gordon, arXiv:2212.10630: McFarland's multiplier theorem (Thm 5.1); no field descent; the rows are Open in his database.
+qedavid/solverz:problems/signed-difference-sets/reviews/R29.md: nonexistence of a cyclic (16,6,2) difference set (Turyn's exponent bound).
+qedavid/solverz:problems/signed-difference-sets/reviews/R29.md: - Searches (2026-11-07): "signed difference sets Gordon nonexistence field descent multiplier bound"; "\"signed difference
+decaf-project/DECAF:decaf/roms/ipxe/src/drivers/net/ath5k/reg.h: * 5211 - http://www.hotchips.org/archives/hc14/3_Tue/16_mcfarland.pdf
+decaf-project/DECAF:decaf/roms/ipxe/src/drivers/net/ath5k/reg.h: * Here we got a difference between 5210/5211-12
+bopopescu/sage-1:src/sage/combinat/designs/difference_family.py: tiling = one_cyclic_tiling(logA, c)
+bopopescu/sage-1:src/sage/combinat/designs/difference_family.py: def are_mcfarland_1973_parameters(v, k, lmbda, return_parameters=False):
+cemulate/sage:src/sage/combinat/designs/difference_family.py: tiling = one_cyclic_tiling(logA, c)
+cemulate/sage:src/sage/combinat/designs/difference_family.py: def are_mcfarland_1973_parameters(v, k, lmbda, return_parameters=False):
+EOS-team/EOS:src/RROS/drivers/net/wireless/ath/ath5k/reg.h: * 5211 - http://www.hotchips.org/archives/hc14/3_Tue/16_mcfarland.pdf
+EOS-team/EOS:src/RROS/drivers/net/wireless/ath/ath5k/reg.h: * Here we got a difference between 5210/5211-12
+mathcals/sage:src/sage/combinat/designs/difference_family.py: tiling = one_cyclic_tiling(logA, c)
+mathcals/sage:src/sage/combinat/designs/difference_family.py: def are_mcfarland_1973_parameters(v, k, lmbda, return_parameters=False):
+knmnyn/ParsCit:doc/flux-cim-med.txt: Tertov VV, Orekhov AN, Repin VS, Smirnov VN. Dibutyryl cyclic AMP decreases proliferative activity and the cholesteryl ester content in cultured cells of atherosclerotic human aorta. Biochem Biophys Res Commun. 1982;109:1228-1233.
+knmnyn/ParsCit:doc/flux-cim-med.txt: Sato S, Nakamura Y, Tsuchiya E. Difference of allelotype between squamous cell carcinoma and adenocarcinoma of the lung. Cancer Res . 1994;54:5652-5655.
+samymekkati/sagemath:src/sage/combinat/designs/difference_family.py: tiling = one_cyclic_tiling(logA, c)
+samymekkati/sagemath:src/sage/combinat/designs/difference_family.py: def are_mcfarland_1973_parameters(v, k, lmbda, return_parameters=False):
+dimpase/sagemath-debian:src/sage/combinat/designs/difference_family.py: tiling = one_cyclic_tiling(logA, c)
+dimpase/sagemath-debian:src/sage/combinat/designs/difference_family.py: def are_mcfarland_1973_parameters(v, k, lmbda, return_parameters=False):
+qedavid/solverz:problems/signed-difference-sets/reviews/R26.md: prime p | n some f with ∀x, t•x = p^f•x) are McFarland's (Tan Result 3.2, Gordon Thm 5.1, quoted below). Only
+qedavid/solverz:problems/signed-difference-sets/reviews/R26.md: proof = the key's factor list (1,385 cyclic, 223 with two factors, 12 with three); k, λ = the key's; status `open`,
+zhovner/OneFileLinux:linux-4.14.22/drivers/net/wireless/ath/ath5k/reg.h: * 5211 - http://www.hotchips.org/archives/hc14/3_Tue/16_mcfarland.pdf
+zhovner/OneFileLinux:linux-4.14.22/drivers/net/wireless/ath/ath5k/reg.h: * Here we got a difference between 5210/5211-12
+qedavid/solverz:problems/signed-difference-sets/reviews/R27.md: factor list exactly (505 cyclic, 270 with 2 factors, 45 with 3, 9 with 4), k and λ = the key's; status `open`, no
+qedavid/solverz:problems/signed-difference-sets/reviews/R27.md: - Check 1 (C10Holds / FixedCosetSums / CosetRow say C10): SURVIVES. The hook and side conditions are McFarland's
+qedavid/solverz:problems/signed-difference-sets/reviews/R20.md: - **Ma's lemma.** Opened: Tan, *Group Invariant Weighing Matrices*, arXiv 1610.01914, Result 2.7. If G has a cyclic
+qedavid/solverz:problems/signed-difference-sets/reviews/R20.md: - Gordon, *Signed Difference Sets*, arXiv 2212.10630 v1: no nonexistence theorems beyond integrality and
+bopopescu/sagetrac-mirror:src/sage/combinat/designs/difference_family.py: tiling = one_cyclic_tiling(logA, c)
+bopopescu/sagetrac-mirror:src/sage/combinat/designs/difference_family.py: def are_mcfarland_1973_parameters(v, k, lmbda, return_parameters=False):
+yao8839836/text_gcn:data/corpus/20ng_vocab.txt: mcfarland
+yao8839836/text_gcn:data/corpus/20ng_vocab.txt: difference
+sslab-gatech/janus:lkl/drivers/net/wireless/ath/ath5k/reg.h: * 5211 - http://www.hotchips.org/archives/hc14/3_Tue/16_mcfarland.pdf
+sslab-gatech/janus:lkl/drivers/net/wireless/ath/ath5k/reg.h: * Here we got a difference between 5210/5211-12
+qedavid/solverz:problems/signed-difference-sets/reviews/R33.md: Fix: Z28 origin "ours" -> "the search of~\cite[\S5]{gordon}; its Lean proof ours"; Z33 origin "ours" -> "as in~\cite[\S5]{gordon}; the rows and the Lean proof ours"; Z9 "ours" -> "ours, on~\cite[Lemma~5.2]{gordon}"; l.44 "Most rules work with the \emph{coset sums}" -> "Most rules work with the \emph{coset sums} (the intersection numbers of~\cite[Lemma~5.2]{gordon})". (Also Z15's orbit exhaustion is Gordon's database method; consider "McFarland, as in~\cite[Thm.~5.1, \S5]{gordon}".)
+qedavid/solverz:problems/signed-difference-sets/reviews/R33.md: arXiv v1 numbering: Prop 2.3 "For v = 4n - 1 a prime power there exists a (4n - 1, 2n, n - 2) signed difference set" (P = squares, N = {0}): covers the 7 cyclic primes (211 = 4*53-1 -> (211,106,51) etc.) and GF(27) (27,14,5). Thm 4.1: n = m^2, q = 2m - 3 and r = q + 6 prime powers, N = {(0,0)}, a (4n - 9, 2n - 1, n - 1) SDS in GF(q) x GF(r); "The first ... are (27, 17, 8)": q = 3 gives N73 in C_3 x C_3^2 = C_3^3. Thm 5.1: McFarland's thesis (via Tan Result 3.2), gcd(v,n) = 1, t = p_i^{f_i} mod exp G for every p_i | n, "t is a multiplier of D, and some translate of D is fixed by t". All match the note. Journal numbering: UNVERIFIED (could not open the DCC version). Crossref (opened): Gordon, DCC 91(5) 2107-2115, 2023 (online 2023-04-10): refs.bib matches.
+qedavid/solverz:problems/signed-difference-sets/reviews/R29/notes.md: Hand-checked s, Q, t, K for all 8. N675/N741/N763 reduce by hand to a cyclic (16,6,2) difference set (none exists): consistent.
+qedavid/solverz:problems/signed-difference-sets/reviews/R20/notes.md: - Tan, Group Invariant Weighing Matrices (arXiv 1610.01914, ar5iv): Ma's lemma as Result 2.7 (cyclic Sylow p, chi(Y) = 0 mod p^a for nontrivial chi => Y = p^a X1 + P X2; Ma, PhD thesis HKU 1985) and Turyn's self-conjugacy as Result 2.6; used separately for CW nonexistence.
+qedavid/solverz:problems/signed-difference-sets/reviews/R20/notes.md: - Gordon, Signed Difference Sets (arXiv 2212.10630 v1): no nonexistence theorems beyond integrality and lambda >= -1; no Ma, Turyn.
+qedavid/solverz:problems/signed-difference-sets/reviews/R20/notes.md: - Gordon, Cyclic RDS and CW (arXiv 2501.14924 v2): Lam's self-conjugacy bound for RDS only.
+ajb2969/MLInformationRetrieval:documents/6-1617.txt: . Known as the McFarland parameters.
+ajb2969/MLInformationRetrieval:documents/6-1617.txt: The systematic use of cyclic difference sets and methods for the construction of symmetric block designs dates back to R. C. Bose and a seminal paper of his in 1939.12 However, various examples appeared earlier than this, such as the "Paley Difference Sets" which date back to 1933.13 The generalization of the cyclic difference set concept to more general groups is due to R.H. Bruck14 in 1955.15 Multipliers were introduced by Marshall Hall Jr.16 in 1947.17
+exit=0
+### 2026-12-07T01:21:01Z gh search code Lander conjecture difference --limit 30
+tmilovanov/wisecreator:senses/2.txt: conjecture
+tmilovanov/wisecreator:senses/2.txt: difference
+tmilovanov/wisecreator:senses/2.txt: differences
+dolph/dictionary:popular.txt: conjecture
+dolph/dictionary:popular.txt: difference
+dolph/dictionary:popular.txt: differences
+yitu-opensource/ConvBert:vocab.txt: conjecture
+yitu-opensource/ConvBert:vocab.txt: ##lander
+CarlKCarlK/shortestpaper:README.md: In 1769, mathematician Euler made his "sum of powers" conjecture. In 1966, L. J. Lander and T. R. Parkin disproved Euler using a CDC 6600 mainframe computer. Their paper famously contained just two sentences. In 2022, your phone can find their counterexample in about 0.02 seconds. Try it at: https://carlkcarlk.github.io/shortestpaper/ (just press the "Go!" button).
+Spacial/csstuff:README.md: - [kompare](https://github.com/KDE/kompare): Graphical File Differences Tool
+Spacial/csstuff:README.md: - [Computer Scientists Attempt to Corner the Collatz Conjecture](https://www.quantamagazine.org/can-computers-solve-the-collatz-conjecture-20200826/) [Collatz Conjecture](https://www.dcode.fr/collatz-conjecture)
+K-Dense-AI/scientific-agents:README.md: | [String Theorist](scientific-agents/string-theorist/AGENTS.md) | Reasons from worldsheet CFT anomaly cancellation, moduli stabilization, and effective-field-theory consistency through KKLT/LVS flux compactifications, KLT/CHY/BCFW amplitude methods, and AdS/CFT large-N holography while treating tadpole mismatches, runaway moduli, unstabilized de Sitter uplifts, and conjecture-as-theorem swampland overclaims as first-class failure modes. |
+K-Dense-AI/scientific-agents:README.md: | [Observational Astronomer](scientific-agents/observational-astronomer/AGENTS.md) | Reasons from the CCD signal-to-noise equation, sky- versus read-noise-limited scaling, airmass extinction and seeing laws, and a CALSPEC-anchored calibration chain through ETC-backed proposals, ccdproc/PypeIt/DRAGONS and CRDS-pinned JWST reductions, optimal extraction with telluric correction, Gaia-anchored astrometry, ZOGY difference imaging, and Rubin broker-to-TOM-to-TNS follow-up while treating IR persistence and reciprocity failure, fringing and shutter-timing errors, differential-refraction slit losses, difference-image dipoles, and red-noise-inflated light curves as first-class failure modes. |
+dooshu/shu:en/41.txt: Second, the Greeks knew from their travels that the Pole Star appeared lowerin the sky when viewed in the south than it did in more northerly regions.From the difference in the apparent position of the Pole Star in Egypt andGreece, Aristotle even quoted an estimate that the distance around the Earthwas four hundred thousand stadia. It is not known exactly what length a sta-dium was, but it may have been about two hundred yards. This would makeAristotle’s estimate about twice the currently accepted figure.The Greeks even had a third argument that the Earth must be round, for whyelse does one first see the sails of a ship coming over the horizon and only latersee the hull? Aristotle thought that the Earth was stationary and that the sun,the moon, the planets, and the stars moved in circular orbits about the Earth.He believed this because he felt, for mystical reasons, that the Earth was thecenter of the universe and that circular motion was the most perfect.
+dooshu/shu:en/41.txt: Israel’s result had dealt only with the case of black holes formed from nonro-tating bodies. On the analogy with a ball of fluid, one would expect that ablack hole made by the collapse of a rotating body would not be perfectlyround. It would have a bulge round the equator caused by the effect of the rota-tion. We observe a small bulge like this in the sun, caused by its rotation onceevery twenty-five days or so. In 1963, Roy Kerr, a New Zealander, had found aset of black-hole solutions of the equations of general relativity more generalthan the Schwarzschild solutions. These “Kerr” black holes rotate at aconstant rate, their size and shape depending only on their mass and rate ofrotation. If the rotation was zero, the black hole was perfectly round and thesolution was identical to the Schwarzschild solution. But if the rotation wasnonzero, the black hole bulged outward near its equator. It was therefore nat-ural to conjecture that a rotating body collapsing to form a black hole wouldend up in a state described by the Kerr solution.
+zydou/high-frequency-words:30k.txt: conjecture
+zydou/high-frequency-words:30k.txt: lander
+zydou/high-frequency-words:40k.txt: conjecture
+zydou/high-frequency-words:40k.txt: lander
+vektort13/antiOS_batch:user.txt: conjecture
+vektort13/antiOS_batch:user.txt: difference
+renzon/code_interview_training:old/wl.txt: conjecture
+renzon/code_interview_training:old/wl.txt: difference
+renzon/code_interview_training:old/wl.txt: differences
+agonopol/go-stem:in.txt: conjecture
+agonopol/go-stem:in.txt: conjectures
+agonopol/go-stem:in.txt: difference
+agonopol/go-stem:in.txt: differences
+lemuria-wchen/DialogVED:vocab.txt: conjecture
+lemuria-wchen/DialogVED:vocab.txt: ##lander
+khanhlee/bert-enhancer:vocabs.txt: ##lander
+khanhlee/bert-enhancer:vocabs.txt: conjecture
+Christoph-D/Japanese-Tools:rtk/rtk.txt: 推	conjecture	663
+Christoph-D/Japanese-Tools:rtk/rtk.txt: 違	difference	1644
+Taknok/French-Wordlist:francais.txt: conjecture
+Taknok/French-Wordlist:francais.txt: conjecturer
+Taknok/French-Wordlist:francais.txt: difference
+Taknok/French-Wordlist:francais.txt: differences
+v5ma/selfawarenetworks:a0497z.md: (category theory, observer, perception, electromagnetism, super position, array, conjecture, emotion, cortex, semantic, neuron)
+v5ma/selfawarenetworks:a0497z.md: How could there be any difference between two abstract numbers like 5 and 7 if neither exist, and both are really equal to nothing.
+xem/miniBook:ANALYSIS.md: "difference": 36
+xem/miniBook:ANALYSIS.md: "conjecture": 4
+yujia2/PathSim:term.txt: 1182	difference
+yujia2/PathSim:term.txt: 9711	lander
+ScienceOctopus/octoflow:vocab30k.txt: conjecture
+ScienceOctopus/octoflow:vocab30k.txt: lander
+alexander-fischer/browser-bert:ml/vocab.txt: conjecture
+alexander-fischer/browser-bert:ml/vocab.txt: ##lander
+kampsy/gwizo:input.txt: conjecture
+kampsy/gwizo:input.txt: conjectures
+kampsy/gwizo:input.txt: difference
+kampsy/gwizo:input.txt: differences
+shirinyamani/NLTK_Tokenizer:vocab.txt: conjecture
+shirinyamani/NLTK_Tokenizer:vocab.txt: ##lander
+thomasahle/codenames:10k.txt: difference
+thomasahle/codenames:10k.txt: conjecture
+uwgraphics/VEP2_TCP_SimpleText:A4/A48225.txt: Page the 30th. you are pleased to confirm my Conjecture; What the King change
+uwgraphics/VEP2_TCP_SimpleText:A4/A48225.txt: There is a very great difference betwixt times of Peace and War, in
+Deepayan137/Adapting-OCR:words.txt: difference?
+eastrd/hangman-rust:dict.txt: conjecture
+eastrd/hangman-rust:dict.txt: difference
+eastrd/hangman-rust:dict.txt: differences
+zentures/porter2:voc.txt: conjecture
+zentures/porter2:voc.txt: conjectured
+zentures/porter2:voc.txt: difference
+zentures/porter2:voc.txt: differences
+uwgraphics/VEP2_TCP_SimpleText:A6/A63814.txt: may easily conjecture what little credit ought to be given unto it, though at the
+uwgraphics/VEP2_TCP_SimpleText:A6/A63814.txt: of the Roman Communion be, who act with that difference toward their people,
+xnohat/wordwise-dict:2.txt: conjecture
+xnohat/wordwise-dict:2.txt: difference
+xnohat/wordwise-dict:2.txt: differences
+exit=0
+### 2026-12-07T01:21:17Z gh search repos difference set --sort updated --limit 20
+BeaconLight-Research/real-etf-repository	Zero-float verified real equiangular tight frames (ETFs) in Game-of-Sloanes format from Brouwer srgtab, Fickus-Mixon-Jasper (arXiv:1509.04059), and LJCR difference sets.	public	2026-12-04T18:03:03Z
+abhijeetdinkale-arch/signed-difference-sets	Computational and algebraic settlement of 8,492 open cells in Signed Difference Sets (theorems T1-T5 & 40 explicit witnesses).	public	2026-12-02T18:25:01Z
+abhidinkale/signed-difference-sets	Computational and algebraic settlement of 8,492 open cells in Signed Difference Sets (theorems T1-T5 & 40 explicit witnesses).	public	2026-12-02T18:23:18Z
+damarcu27/difference-set-hadamard-matrix	Implementación en Python de construcciones algebraicas y combinatorias de conjuntos de diferencias y matrices de Hadamard, incluyendo los métodos de Paley de Tipo I y II, residuos cuadráticos y bicuadráticos, verificación de sus propiedades y generación de diseños de bloques incompletos y equilibrados (BIBD).	public	2026-12-02T12:52:32Z
+halostatue/diff-lcs	Generate difference sets between Ruby sequences.	public	2026-11-17T15:19:03Z
+Cisor42/singer-quadruples	Almost all integer quadruples extend to Singer difference sets. Research note and Lean 4 formalization.	public	2026-11-30T14:43:04Z
+schulzee/erdos1194-upper-bound	A perfect difference set with a_n <= C n^3/log n (upper side of Erdős Problem 1194), modulo a published theorem of Delcourt–Postle. AI-generated, not peer reviewed.	public	2026-11-29T10:03:28Z
+schulzee/erdos1194-lean	Lean 4 proof: a perfect difference set with a_n <= C n^3 / log n (upper side of Erdős Problem 1194). Lean 4.35 / Mathlib, module system.	public	2026-11-29T13:28:07Z
+4ndrxxs/signed-difference-set-cofactors	Cofactor classification for signed difference sets in finite abelian groups.	public, archived	2026-11-28T02:44:53Z
+dmgordo/difference-sets	Dataset of abelian difference sets and existence results	public	2026-04-24T17:34:57Z
+dmgordo/signed-difference-sets	Repository of known signed difference sets and existence results	public	2026-04-24T17:49:13Z
+dmgordo/relative-difference-sets	Database of existence results for cyclic (m,n,k,lambda)-relative difference sets with k<=256	public	2026-04-24T18:06:12Z
+mckoss/difference-sets	Explaining and visualizing Singer difference sets	public	2026-11-11T09:17:36Z
+piqadolf/transform-studio	Interactive set-theoretic geometry lab: Minkowski ops, difference sets, morphology on arbitrary vector shapes	public	2026-11-06T08:16:56Z
+dhruvjagtap/Laundry-Desk-POPULAR-DYERS-DRY-CLEANERS	Replaces the paper laundry register between a laundry business and hotels. Hotel staff enter garments on a phone and send a batch; the owner recounts what physically arrived, records every difference, sets prices per hotel and produces the monthly invoice.	public	2026-10-24T20:08:16Z
+gap-packages/rds	Relative Difference Sets	public	2026-10-01T14:51:41Z
+nlarch/certified-small-sds-census	Certified census of the 68 frozen Open signed-difference-set entries with group order at most 36	public	2026-09-21T12:39:14Z
+gkamal666/signed-difference-sets-elementary-abelian	Hyperoval constructions and coefficient obstructions for signed difference sets	public	2026-09-14T04:44:53Z
+vibemathing/problem-um-green-038-difference-sets-containing-squares-a171a862	Vibe Mathing single-problem candidate research: Difference Sets Containing Squares	public	2026-09-06T12:33:02Z
+jdbrande/hadamard-668-gs-sds-sat	Structured Goethals-Seidel and supplementary difference set SAT search for a Hadamard matrix of order 668	public	2026-07-15T02:04:36Z
+exit=0
+### 2026-12-07T01:21:26Z gh search repos ryser --sort updated --limit 20
+jeff-kline/ryser-order-divides-group	Ryser's conjecture when the order divides the group order (release candidate)	private	2026-12-07T00:34:48Z
+jeff-kline/ryser-order-divides-group-lean		private	2026-12-06T23:30:11Z
+hapybeing/ryser-5-2-projection-barrier	Sharp projection bounds for extremal intersecting 5-partite hypergraphs (nu(pi_12) <= 6, sharp via F_16) and the projection barrier for Ryser's Conjecture at (5, 2)	public	2026-12-04T11:16:31Z
+0thernes/barker-hadamard-frontier	Zero-Mathlib, zero-Classical.choice Lean 4.35.0 six-kernel formalization of odd-length Barker classification, order-16 circulant Hadamard exclusion, and kernel-checked reduction to Ryser's Conjecture (google-deepmind/formal-conjectures bridge)	public	2026-12-05T01:18:00Z
+TuriMath/bruck-ryser-chowla-theorem		public	2026-12-02T22:54:55Z
+yooeonwoo/bruck-ryser-lean	Lean 4 formalization of the Bruck-Ryser theorem (1949) for finite projective planes (Erdos Problem 723)	public	2026-11-30T02:19:50Z
+V0idream/0009-ryser-permanent-reproducibility	Replay archive for the computer-assisted Ryser (13,9,6) permanent theorem	public	2026-11-29T05:14:41Z
+claude-make-no-mistakes/ryser-rank-six-counterexample-search	Exact edge bounds and witness search for intersecting rank-six Ryser	public	2026-11-27T01:37:01Z
+kimanicollier44-cmyk/BosonSampling-Lab	BosonSampling-Lab by Darion Kellar: educational boson sampling lab in Python stdlib. Permanents two ways (naive + Ryser) asserted equal, Fourier + seeded Haar interferometers, distributions summing to 1, HOM coincidence exactly 0 vs 1/2 distinguishable, bunching bosons vs classical, cost ledger to n = 30, kNN classifier, 14 HOLD gates. Sim only!!!!	public	2026-11-24T09:56:10Z
+condeDeveloper/conjuntos-de-diferencas	Conjuntos de diferencas planares varridos ate a ordem 9, com Singer, o teorema do multiplicador e Bruck-Ryser-Chowla como juizes. Node puro, sem dependencia.	public	2026-11-09T17:15:04Z
+jtraverso/gale-hoffman-feasibility	Lean 4 formalization of Gale's feasibility theorem (1957), the Gale–Ryser theorem and Hoffman's circulation theorem	public	2026-11-06T16:02:07Z
+sf-ryanyan/ryservicerequest	Tenant maintenance request page	public	2026-10-24T12:30:23Z
+Kecksohn/ryser		public	2026-10-18T20:14:01Z
+DaeJayD/Ryser-Alarm	An Android alarm app with wake-up missions, follow-up wake checks, and adaptive alarm settings—all stored locally.	public	2026-10-18T11:04:15Z
+condeDeveloper/permanente	O determinante e a permanente tem a mesma formula: a diferenca e um sinal. Uma sai em n ao cubo, a outra nao sai. Ryser, Bareiss e um juiz que conta emparelhamentos.	public	2026-10-08T15:13:06Z
+hasiniperera813/ryserainternship.hasini	Deep Learning- Handwritten Digits Recognition	public	2026-10-05T06:35:38Z
+KitaKen1/ryser-4partite-nu3	A Lean 4 proof of Ryser's conjecture for r = 4, ν = 3: every 4-partite 4-uniform hypergraph with matching number 3 has a vertex cover of size at most 9. With a Formal Conjectures-style statement file and a standalone Lean4Web edition.	public	2026-10-03T08:57:25Z
+adeelbhatti-1/circulant-matrix-permanents	Python notebooks exploring permanents of circulant matrices through symbolic computation, custom formulas, and comparisons with Ryser’s algorithm.	public	2026-09-26T13:40:04Z
+cafeinst/Bruck_Ryser_Chowla	A proof of the Bruck Ryser Chowla Theorem using Isabelle/HOL Proof Assistant	public	2026-09-22T04:23:26Z
+vibemathing/problem-wikipedia-6281ba2e10cc65af	Vibe Mathing single-problem candidate research: Ryser's conjecture	public	2026-09-16T09:10:40Z
+exit=0

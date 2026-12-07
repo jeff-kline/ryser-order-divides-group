@@ -56,5 +56,25 @@ The parameter reduction of Lemma 3.1, or a self-conjugacy special case, could ap
   - Johnson, Zenodo 24769057 (signed difference sets);
   - Osele, Zenodo 18812696 (Menon).
 
+## Rescan before public visibility, 7 December 2026, 01:19–01:24 UTC
+Verdict: CLEAN. The root agent ran this rescan itself while the repository was private.
+
+- **Hexagon.**
+  - Searches for Ryser, Lander, McFarland, "difference set", "cyclic difference" and Turyn returned 15 identifiers; all titles were checked.
+  - Relevant: only Giraudin (2611.00102) and Banica's survey "Circulant Hadamard matrices, old and new" (2612.00493). We opened the survey's PDF. Its difference-set section treats two-valued circulant matrices ($N\le4n$), with no statement about general cyclic parameters. The rest are unrelated (Lander as a surname, representation theory, permanents, Golay pairs, difference matrices).
+  - RSS feed: 50 newest items through 7 December 2026, 01:16 UTC. No difference-set paper.
+- **aiXiv.**
+  - Searches for Ryser, Lander, "difference set" and McFarland. Every December 2026 hit and the November difference-set hits were opened by identifier (29 pages).
+  - Relevant: only Giraudin (2611.00632).
+  - Two identifiers (2612.02969, 2612.05709) returned the site's generic page: title NOT CHECKED.
+- **GitHub** ([log](github-prepublic-rescan.txt)).
+  - The positive control `gh search repos butson` listed `acprk/butson-hadamard-prime-once`.
+  - Code searches: "Ryser difference conjecture", "McFarland difference cyclic", "Lander conjecture difference". Repository searches: "difference set" and "ryser", by update date.
+  - `lefttosolve2/open-math-agents` contains a Lean statement of Lander's conjecture, with no proof.
+  - `vibemathing/problem-wikipedia-6281ba2e10cc65af` is a problem template for "Ryser's conjecture", created and last updated on 16 September 2026, with no results.
+  - The rest are unrelated: signed difference sets, Singer quadruples, Butson matrices, Ryser's hypergraph and permanent problems.
+- **arXiv** (export API, newest first): Ryser AND difference; Lander AND difference; McFarland AND difference; title "difference sets".
+  - Nearest: Schmidt's Hadamard difference sets of order $4p^2$ (27 October 2026, Menon parameters), already listed.
+
 ## Rescan before tagging
-To be recorded here, within 7 days before the tag.
+If the tag is more than 7 days after 7 December 2026, rescan again and record it here.
