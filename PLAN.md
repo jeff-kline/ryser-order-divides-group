@@ -1,6 +1,6 @@
-# Release plan, v0.1.0
+# Release plan
 
-State: ADMITTED 7 December 2026 (v0.1.0).
+State: v0.1.0 ADMITTED 7 December 2026. v0.2.0 (Lean formalization in `lean/`) is a release candidate.
 
 Owners:
 - Root agent (Claude): edits, integration, dispositions.
